@@ -1,0 +1,305 @@
+{
+ "t1": {
+  "caption": "The three channels of the test and their roles.",
+  "widths": [
+   1500,
+   3500,
+   2738,
+   1900
+  ],
+  "header": [
+   "Channel",
+   "Device",
+   "Rate and time base",
+   "Role in this study"
+  ],
+  "rows": [
+   [
+    "Reference",
+    "PCB 356A43 triaxial IEPE accelerometer, read by an HBM QuantumX MX840B in IEPE mode",
+    "300 Hz on the amplifier clock; 50 Hz low-pass filter",
+    "Reference"
+   ],
+   [
+    "Phone",
+    "Android smartphone, MEMS accelerometer",
+    "300.02 Hz on the phone clock, mapped to the logger clock",
+    "Device under test"
+   ],
+   [
+    "Arm",
+    "Kinova Gen3 feedback, wrist IMU",
+    "628 Hz mean; arrival times on the logger",
+    "Motion phases and an alignment check only"
+   ]
+  ]
+ },
+ "t2": {
+  "caption": "Time base and alignment. The alignment maps the phone time t to the reference time t + S(t).",
+  "widths": [
+   5900,
+   3738
+  ],
+  "header": [
+   "Quantity",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Phone clock drift against the logger clock",
+    "+17.8 ppm"
+   ],
+   [
+    "Transport latency: median / 95th percentile / maximum",
+    "2.33 / 4.57 / 16.6 ms"
+   ],
+   [
+    "Coarse shift, RMS envelopes (r)",
+    "13.0936 s (0.998)"
+   ],
+   [
+    "Second-best maximum of the coarse search",
+    "r = 0.863, more than 1 s away"
+   ],
+   [
+    "Fine shift, outbound traversal (r of |a|)",
+    "13.09310 s (0.966)"
+   ],
+   [
+    "Fine shift, return traversal (r of |a|)",
+    "13.09485 s (0.965)"
+   ],
+   [
+    "Linear drift term of S(t)",
+    "1.75 ms over 8.74 s (200 ppm)"
+   ],
+   [
+    "Time error of the paired samples: median / maximum",
+    "0.80 / 1.67 ms"
+   ],
+   [
+    "Check 1: coarse shift with the arm IMU in place of the phone",
+    "13.0772 s (16.4 ms from the phone value)"
+   ],
+   [
+    "Check 2: residual delay from the phase slope, 5–40 Hz, X / Y / Z",
+    "+0.41 / −0.16 / −0.28 ms"
+   ]
+  ]
+ },
+ "t3": {
+  "caption": "RMS acceleration (m/s²) in three bands, at rest and during the motion. Each cell gives X / Y / Z.",
+  "widths": [
+   3338,
+   2100,
+   2100,
+   2100
+  ],
+  "header": [
+   "Instrument and state",
+   "0.4–20 Hz",
+   "20–45 Hz",
+   "45–55 Hz"
+  ],
+  "rows": [
+   [
+    "Reference, rest (21.4 s)",
+    "0.010 / 0.011 / 0.010",
+    "0.059 / 0.007 / 0.059",
+    "0.007 / 0.037 / 0.007"
+   ],
+   [
+    "Phone, rest (8.3 s)",
+    "0.006 / 0.006 / 0.007",
+    "0.006 / 0.007 / 0.006",
+    "0.003 / 0.005 / 0.004"
+   ],
+   [
+    "Arm IMU, rest (8.3 s) ¹",
+    "0.007 / 0.008 / 0.008",
+    "0.007 / 0.007 / 0.008",
+    "0.003 / 0.004 / 0.004"
+   ],
+   [
+    "Reference, motion (17.5 s)",
+    "0.338 / 0.112 / 0.219",
+    "0.233 / 0.066 / 0.157",
+    "0.205 / 0.073 / 0.088"
+   ],
+   [
+    "Phone, motion (17.5 s)",
+    "0.309 / 0.107 / 0.193",
+    "0.208 / 0.068 / 0.145",
+    "0.180 / 0.075 / 0.080"
+   ]
+  ],
+  "note": "¹ The arm IMU values are on its own axes. The phone values are on the reference axes."
+ },
+ "t4": {
+  "caption": "Agreement between the phone and the reference on held-out data (n = 5242 sample pairs), with 95% block-bootstrap confidence intervals. Each traversal uses the rotation fitted on the other traversal.",
+  "widths": [
+   2338,
+   2433,
+   2433,
+   2434
+  ],
+  "header": [
+   "Metric",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "rows": [
+   {
+    "span": "0.4–20 Hz (primary band)"
+   },
+   [
+    "Pearson r",
+    "0.981 [0.977, 0.984]",
+    "0.924 [0.897, 0.943]",
+    "0.981 [0.979, 0.983]"
+   ],
+   [
+    "CCC",
+    "0.977 [0.973, 0.981]",
+    "0.923 [0.897, 0.941]",
+    "0.974 [0.970, 0.976]"
+   ],
+   [
+    "RMSE (m/s²)",
+    "0.067 [0.061, 0.073]",
+    "0.043 [0.036, 0.050]",
+    "0.047 [0.041, 0.052]"
+   ],
+   [
+    "Bias (m/s²)",
+    "0.000 [−0.004, +0.004]",
+    "0.000 [−0.003, +0.003]",
+    "0.000 [−0.001, +0.001]"
+   ],
+   [
+    "Lower LoA (m/s²)",
+    "−0.132 [−0.142, −0.119]",
+    "−0.085 [−0.098, −0.071]",
+    "−0.092 [−0.102, −0.080]"
+   ],
+   [
+    "Upper LoA (m/s²)",
+    "+0.132 [+0.118, +0.145]",
+    "+0.085 [+0.071, +0.097]",
+    "+0.092 [+0.080, +0.103]"
+   ],
+   [
+    "Amplitude ratio",
+    "0.917 [0.902, 0.931]",
+    "0.953 [0.925, 0.995]",
+    "0.881 [0.870, 0.892]"
+   ],
+   {
+    "span": "0.4–50 Hz"
+   },
+   [
+    "Pearson r",
+    "0.962 [0.951, 0.970]",
+    "0.814 [0.743, 0.864]",
+    "0.954 [0.944, 0.962]"
+   ],
+   [
+    "CCC",
+    "0.958 [0.947, 0.965]",
+    "0.813 [0.742, 0.863]",
+    "0.949 [0.937, 0.957]"
+   ],
+   [
+    "RMSE (m/s²)",
+    "0.118 [0.111, 0.126]",
+    "0.085 [0.079, 0.092]",
+    "0.085 [0.079, 0.092]"
+   ],
+   [
+    "Bias (m/s²)",
+    "0.000 [−0.004, +0.005]",
+    "0.000 [−0.003, +0.003]",
+    "0.000 [−0.001, +0.002]"
+   ],
+   [
+    "Lower LoA (m/s²)",
+    "−0.231 [−0.245, −0.218]",
+    "−0.167 [−0.180, −0.155]",
+    "−0.167 [−0.179, −0.155]"
+   ],
+   [
+    "Upper LoA (m/s²)",
+    "+0.231 [+0.215, +0.249]",
+    "+0.167 [+0.155, +0.181]",
+    "+0.167 [+0.155, +0.180]"
+   ],
+   [
+    "Amplitude ratio",
+    "0.909 [0.900, 0.919]",
+    "0.954 [0.923, 0.989]",
+    "0.895 [0.884, 0.906]"
+   ]
+  ]
+ },
+ "t5": {
+  "caption": "The first trial and the present trial, phone against the reference.",
+  "widths": [
+   3638,
+   3000,
+   3000
+  ],
+  "header": [
+   "Quantity",
+   "First trial (15 July 2026)",
+   "Present trial (4 September 2026)"
+  ],
+  "rows": [
+   [
+    "Phone samples per second in the record",
+    "12.96",
+    "300.02"
+   ],
+   [
+    "Time of each phone sample",
+    "logger loop, uncertain by ±38 ms",
+    "phone clock, mapped to the logger clock"
+   ],
+   [
+    "Low-pass filter before the rate reduction",
+    "none",
+    "not applicable (no rate reduction)"
+   ],
+   [
+    "Band of the comparison",
+    "whole record, up to 6.5 Hz with aliased content",
+    "0.4–20 Hz"
+   ],
+   [
+    "Held-out samples",
+    "39 (last 30% of the record)",
+    "5242 (two traversals, cross-validated)"
+   ],
+   [
+    "Held-out r, X / Y / Z",
+    "0.740 / 0.758 / 0.452",
+    "0.981 / 0.924 / 0.981"
+   ],
+   [
+    "Held-out CCC, X / Y / Z",
+    "0.682 / 0.739 / 0.434",
+    "0.977 / 0.923 / 0.974"
+   ],
+   [
+    "RMSE (m/s²), X / Y / Z",
+    "0.391 / 0.226 / 0.220",
+    "0.067 / 0.043 / 0.047"
+   ],
+   [
+    "Half-width of the LoA (m/s²), X / Y / Z",
+    "0.776 / 0.446 / 0.425",
+    "0.132 / 0.085 / 0.092"
+   ]
+  ]
+ }
+}

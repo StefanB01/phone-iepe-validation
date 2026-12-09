@@ -1,0 +1,114 @@
+{
+  "run": "T7_r1_20261127_161145",
+  "fs_ref_hz": 4800.007679608015,
+  "fs_phone_hz": 300.0281140358962,
+  "taps_ref": 16,
+  "taps_phone": 16,
+  "rule_hz": 230.0,
+  "axes": {
+    "x": {
+      "ref_peaks": [
+        {
+          "f_hz": 7.031261249425803,
+          "height": 4.373508914907836,
+          "phone_too": true,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 7.617199686877953,
+          "height": 4.697395472312135,
+          "phone_too": true,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 35.742244684581166,
+          "height": 4.821011718819881,
+          "phone_too": true,
+          "in_phone_band": true
+        }
+      ],
+      "phone_peaks": [
+        [
+          7.031908922716317,
+          3.2887175339360915
+        ],
+        [
+          7.617901332942677,
+          3.4333516639526365
+        ],
+        [
+          35.74553702380794,
+          4.186543702257082
+        ]
+      ],
+      "first_clamp_resonance_hz": null,
+      "error_at_50hz_pct": null,
+      "accepted": true
+    },
+    "y": {
+      "ref_peaks": [
+        {
+          "f_hz": 8.789076561782254,
+          "height": 3.0417782991500792,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 18.750029998468808,
+          "height": 3.70981859978812,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 19.335968435920957,
+          "height": 4.699256497812689,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 19.921906873373107,
+          "height": 4.501582948102867,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 294.72703403843155,
+          "height": 4.644461898043072,
+          "phone_too": false,
+          "in_phone_band": false
+        }
+      ],
+      "phone_peaks": [],
+      "first_clamp_resonance_hz": 8.789076561782254,
+      "error_at_50hz_pct": Infinity,
+      "accepted": false
+    },
+    "z": {
+      "ref_peaks": [
+        {
+          "f_hz": 19.335968435920957,
+          "height": 3.12436220260851,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 19.921906873373107,
+          "height": 3.8083975279094533,
+          "phone_too": false,
+          "in_phone_band": true
+        },
+        {
+          "f_hz": 383.7896765311584,
+          "height": 3.408439558402667,
+          "phone_too": false,
+          "in_phone_band": false
+        }
+      ],
+      "phone_peaks": [],
+      "first_clamp_resonance_hz": 19.335968435920957,
+      "error_at_50hz_pct": Infinity,
+      "accepted": false
+    }
+  },
+  "accepted_all_axes": false
+}

@@ -1,0 +1,396 @@
+{
+  "runs": {
+    "T0S_r1": {
+      "rc": 0,
+      "folder": "T0S_r1_20261127_171131",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:12:33",
+      "status": "ok"
+    },
+    "T2S_r1": {
+      "rc": 0,
+      "folder": "T2S_r1_20261127_171233",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:14:08",
+      "status": "ok"
+    },
+    "T2S_r2": {
+      "rc": 0,
+      "folder": "T2S_r2_20261127_171408",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:15:44",
+      "status": "ok"
+    },
+    "T2S_r3": {
+      "rc": 0,
+      "folder": "T2S_r3_20261127_171544",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:17:18",
+      "status": "ok"
+    },
+    "T2S_r4": {
+      "rc": 0,
+      "folder": "T2S_r4_20261127_171719",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:18:53",
+      "status": "ok"
+    },
+    "T2S_r5": {
+      "rc": 0,
+      "folder": "T2S_r5_20261127_171854",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:20:28",
+      "status": "ok"
+    },
+    "T2S_r6": {
+      "rc": 0,
+      "folder": "T2S_r6_20261127_172029",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:22:03",
+      "status": "ok"
+    },
+    "T2S_r7": {
+      "rc": 0,
+      "folder": "T2S_r7_20261127_172204",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:23:39",
+      "status": "ok"
+    },
+    "T2S_r8": {
+      "rc": 0,
+      "folder": "T2S_r8_20261127_172340",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:25:14",
+      "status": "ok"
+    },
+    "T2S_r9": {
+      "rc": 0,
+      "folder": "T2S_r9_20261127_172515",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:26:49",
+      "status": "ok"
+    },
+    "T2S_r10": {
+      "rc": 0,
+      "folder": "T2S_r10_20261127_172650",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:28:24",
+      "status": "ok"
+    },
+    "T3S_v0.025_r1": {
+      "rc": 0,
+      "folder": "T3S-v025_r1_20261127_174408",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:45:58",
+      "status": "ok"
+    },
+    "T3S_v0.025_r2": {
+      "rc": 0,
+      "folder": "T3S-v025_r2_20261127_174611",
+      "run_status": "complet",
+      "attempt": 2,
+      "time": "17:48:01",
+      "status": "ok"
+    },
+    "T3S_v0.025_r3": {
+      "rc": 0,
+      "folder": "T3S-v025_r3_20261127_174802",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:49:52",
+      "status": "ok"
+    },
+    "T3S_v0.025_r4": {
+      "rc": 0,
+      "folder": "T3S-v025_r4_20261127_174953",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:51:42",
+      "status": "ok"
+    },
+    "T3S_v0.025_r5": {
+      "rc": 0,
+      "folder": "T3S-v025_r5_20261127_175143",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:53:32",
+      "status": "ok"
+    },
+    "T3S_v0.05_r1": {
+      "rc": 0,
+      "folder": "T3S-v050_r1_20261127_175333",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:55:06",
+      "status": "ok"
+    },
+    "T3S_v0.05_r2": {
+      "rc": 0,
+      "folder": "T3S-v050_r2_20261127_175507",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:56:39",
+      "status": "ok"
+    },
+    "T3S_v0.05_r3": {
+      "rc": 0,
+      "folder": "T3S-v050_r3_20261127_175640",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:58:12",
+      "status": "ok"
+    },
+    "T3S_v0.05_r4": {
+      "rc": 0,
+      "folder": "T3S-v050_r4_20261127_175813",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "17:59:45",
+      "status": "ok"
+    },
+    "T3S_v0.05_r5": {
+      "rc": 0,
+      "folder": "T3S-v050_r5_20261127_175946",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:01:19",
+      "status": "ok"
+    },
+    "T3S_v0.10_r1": {
+      "rc": 0,
+      "folder": "T3S-v100_r1_20261127_180120",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:02:44",
+      "status": "ok"
+    },
+    "T3S_v0.10_r2": {
+      "rc": 0,
+      "folder": "T3S-v100_r2_20261127_180245",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:04:09",
+      "status": "ok"
+    },
+    "T3S_v0.10_r3": {
+      "rc": 0,
+      "folder": "T3S-v100_r3_20261127_180410",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:05:34",
+      "status": "ok"
+    },
+    "T3S_v0.10_r4": {
+      "rc": 0,
+      "folder": "T3S-v100_r4_20261127_180535",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:06:59",
+      "status": "ok"
+    },
+    "T3S_v0.10_r5": {
+      "rc": 0,
+      "folder": "T3S-v100_r5_20261127_180700",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:08:25",
+      "status": "ok"
+    },
+    "T3S_v0.20_r1": {
+      "rc": 0,
+      "folder": "T3S-v200_r1_20261127_180826",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:09:51",
+      "status": "ok"
+    },
+    "T3S_v0.20_r2": {
+      "rc": 0,
+      "folder": "T3S-v200_r2_20261127_180952",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:11:16",
+      "status": "ok"
+    },
+    "T3S_v0.20_r3": {
+      "rc": 0,
+      "folder": "T3S-v200_r3_20261127_181117",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:12:41",
+      "status": "ok"
+    },
+    "T3S_v0.20_r4": {
+      "rc": 0,
+      "folder": "T3S-v200_r4_20261127_181242",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:14:06",
+      "status": "ok"
+    },
+    "T3S_v0.20_r5": {
+      "rc": 0,
+      "folder": "T3S-v200_r5_20261127_181407",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:15:31",
+      "status": "ok"
+    },
+    "T3S_opriri_r1": {
+      "rc": 0,
+      "folder": "T3S-opriri_r1_20261127_181532",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:17:11",
+      "status": "ok"
+    },
+    "T3S_opriri_r2": {
+      "rc": 0,
+      "folder": "T3S-opriri_r2_20261127_181712",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:18:53",
+      "status": "ok"
+    },
+    "T3S_opriri_r3": {
+      "rc": 0,
+      "folder": "T3S-opriri_r3_20261127_181854",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:20:34",
+      "status": "ok"
+    },
+    "T8S_x_r1": {
+      "rc": 0,
+      "folder": "T8S-x_r1_20261127_191315",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:15:24",
+      "status": "ok"
+    },
+    "T8S_x_r2": {
+      "rc": 0,
+      "folder": "T8S-x_r2_20261127_191525",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:17:35",
+      "status": "ok"
+    },
+    "T8S_x_r3": {
+      "rc": 0,
+      "folder": "T8S-x_r3_20261127_191735",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:19:45",
+      "status": "ok"
+    },
+    "T8S_y_r1": {
+      "rc": 0,
+      "folder": "T8S-y_r1_20261127_191945",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:21:55",
+      "status": "ok"
+    },
+    "T8S_y_r2": {
+      "rc": 0,
+      "folder": "T8S-y_r2_20261127_192156",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:24:05",
+      "status": "ok"
+    },
+    "T8S_y_r3": {
+      "rc": 0,
+      "folder": "T8S-y_r3_20261127_192406",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:26:16",
+      "status": "ok"
+    },
+    "T8S_z_r1": {
+      "rc": 0,
+      "folder": "T8S-z_r1_20261127_192617",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:28:26",
+      "status": "ok"
+    },
+    "T8S_z_r2": {
+      "rc": 0,
+      "folder": "T8S-z_r2_20261127_192827",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:30:36",
+      "status": "ok"
+    },
+    "T8S_z_r3": {
+      "rc": 0,
+      "folder": "T8S-z_r3_20261127_193037",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "19:32:48",
+      "status": "ok"
+    },
+    "T4S_r1": {
+      "rc": 0,
+      "folder": "T4S_r1_20261127_184045",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:41:51",
+      "status": "ok"
+    },
+    "T4S_r2": {
+      "rc": 0,
+      "folder": "T4S_r2_20261127_184152",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:42:59",
+      "status": "ok"
+    },
+    "T4S_r3": {
+      "rc": 0,
+      "folder": "T4S_r3_20261127_184300",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:44:05",
+      "status": "ok"
+    },
+    "T4S_r4": {
+      "rc": 0,
+      "folder": "T4S_r4_20261127_184406",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:45:12",
+      "status": "ok"
+    },
+    "T4S_r5": {
+      "rc": 0,
+      "folder": "T4S_r5_20261127_184512",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:46:18",
+      "status": "ok"
+    },
+    "T0S_r2": {
+      "rc": 0,
+      "folder": "T0S_r2_20261127_184619",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "18:51:24",
+      "status": "ok"
+    }
+  }
+}

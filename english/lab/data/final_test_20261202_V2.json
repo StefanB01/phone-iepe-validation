@@ -1,0 +1,279 @@
+{
+  "runs": {
+    "T0V_r1": {
+      "rc": 0,
+      "folder": "T0V_r1_20261202_130535",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:06:47",
+      "status": "ok",
+      "phone_corr_samples": 19931
+    },
+    "T2V_r1": {
+      "rc": 0,
+      "folder": "T2V_r1_20261202_130648",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:08:46",
+      "status": "ok",
+      "phone_corr_samples": 33588
+    },
+    "T2V_r2": {
+      "rc": 0,
+      "folder": "T2V_r2_20261202_130847",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:10:46",
+      "status": "ok",
+      "phone_corr_samples": 33428
+    },
+    "T2V_r3": {
+      "rc": 0,
+      "folder": "T2V_r3_20261202_131046",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:12:45",
+      "status": "ok",
+      "phone_corr_samples": 33578
+    },
+    "T3V_v0.025_r1": {
+      "rc": 0,
+      "folder": "T3V-v025_r1_20261202_131246",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:15:00",
+      "status": "ok",
+      "phone_corr_samples": 38090
+    },
+    "T3V_v0.025_r2": {
+      "rc": 0,
+      "folder": "T3V-v025_r2_20261202_131501",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:17:15",
+      "status": "ok",
+      "phone_corr_samples": 38114
+    },
+    "T3V_v0.025_r3": {
+      "rc": 0,
+      "folder": "T3V-v025_r3_20261202_131715",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:19:29",
+      "status": "ok",
+      "phone_corr_samples": 38104
+    },
+    "T3V_v0.05_r1": {
+      "rc": 0,
+      "folder": "T3V-v050_r1_20261202_131930",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:21:27",
+      "status": "ok",
+      "phone_corr_samples": 33083
+    },
+    "T3V_v0.05_r2": {
+      "rc": 0,
+      "folder": "T3V-v050_r2_20261202_132128",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:23:25",
+      "status": "ok",
+      "phone_corr_samples": 33111
+    },
+    "T3V_v0.05_r3": {
+      "rc": 0,
+      "folder": "T3V-v050_r3_20261202_132326",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:25:23",
+      "status": "ok",
+      "phone_corr_samples": 33097
+    },
+    "T3V_v0.10_r1": {
+      "rc": 0,
+      "folder": "T3V-v100_r1_20261202_133122",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:33:11",
+      "status": "ok",
+      "phone_corr_samples": 30668
+    },
+    "T3V_v0.10_r2": {
+      "rc": 0,
+      "folder": "T3V-v100_r2_20261202_133312",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:35:01",
+      "status": "ok",
+      "phone_corr_samples": 30694
+    },
+    "T3V_v0.10_r3": {
+      "rc": 0,
+      "folder": "T3V-v100_r3_20261202_133502",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:36:53",
+      "status": "ok",
+      "phone_corr_samples": 30996
+    },
+    "T3V_v0.20_r1": {
+      "rc": 0,
+      "folder": "T3V-v200_r1_20261202_133653",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:38:43",
+      "status": "ok",
+      "phone_corr_samples": 30613
+    },
+    "T3V_v0.20_r2": {
+      "rc": 0,
+      "folder": "T3V-v200_r2_20261202_133843",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:40:33",
+      "status": "ok",
+      "phone_corr_samples": 30690
+    },
+    "T3V_v0.20_r3": {
+      "rc": 0,
+      "folder": "T3V-v200_r3_20261202_134033",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:42:23",
+      "status": "ok",
+      "phone_corr_samples": 30933
+    },
+    "T3V_opriri_r1": {
+      "rc": 0,
+      "folder": "T3V-opriri_r1_20261202_134224",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:44:29",
+      "status": "ok",
+      "phone_corr_samples": 35100
+    },
+    "T3V_opriri_r2": {
+      "rc": 0,
+      "folder": "T3V-opriri_r2_20261202_134430",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:46:34",
+      "status": "ok",
+      "phone_corr_samples": 35118
+    },
+    "T3YV_v0.025_r1": {
+      "rc": 0,
+      "folder": "T3YV-v025_r1_20261202_134635",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:48:40",
+      "status": "ok",
+      "phone_corr_samples": 35577
+    },
+    "T3YV_v0.025_r2": {
+      "rc": 0,
+      "folder": "T3YV-v025_r2_20261202_134841",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:50:46",
+      "status": "ok",
+      "phone_corr_samples": 35535
+    },
+    "T3YV_v0.025_r3": {
+      "rc": 0,
+      "folder": "T3YV-v025_r3_20261202_135047",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:52:53",
+      "status": "ok",
+      "phone_corr_samples": 35606
+    },
+    "T3YV_v0.05_r1": {
+      "rc": 0,
+      "folder": "T3YV-v050_r1_20261202_135254",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:54:47",
+      "status": "ok",
+      "phone_corr_samples": 31938
+    },
+    "T3YV_v0.05_r2": {
+      "rc": 0,
+      "folder": "T3YV-v050_r2_20261202_135448",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:56:41",
+      "status": "ok",
+      "phone_corr_samples": 31959
+    },
+    "T3YV_v0.05_r3": {
+      "rc": 0,
+      "folder": "T3YV-v050_r3_20261202_135641",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "13:58:34",
+      "status": "ok",
+      "phone_corr_samples": 31921
+    },
+    "T8V_x_r1": {
+      "rc": 0,
+      "folder": "T8V-x_r1_20261202_141050",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:13:25",
+      "status": "ok",
+      "phone_corr_samples": 44926
+    },
+    "T8V_x_r2": {
+      "rc": 0,
+      "folder": "T8V-x_r2_20261202_141327",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:16:02",
+      "status": "ok",
+      "phone_corr_samples": 44955
+    },
+    "T8V_y_r1": {
+      "rc": 0,
+      "folder": "T8V-y_r1_20261202_141603",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:18:39",
+      "status": "ok",
+      "phone_corr_samples": 44975
+    },
+    "T8V_y_r2": {
+      "rc": 0,
+      "folder": "T8V-y_r2_20261202_141840",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:21:15",
+      "status": "ok",
+      "phone_corr_samples": 44855
+    },
+    "T8V_z_r1": {
+      "rc": 0,
+      "folder": "T8V-z_r1_20261202_142116",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:23:52",
+      "status": "ok",
+      "phone_corr_samples": 45034
+    },
+    "T8V_z_r2": {
+      "rc": 0,
+      "folder": "T8V-z_r2_20261202_142353",
+      "run_status": "complet",
+      "attempt": 1,
+      "time": "14:26:28",
+      "status": "ok",
+      "phone_corr_samples": 44932
+    }
+  },
+  "steps": {
+    "app": "13:04:07 (aplicatia si corectie_telefon.json instalate la 10:36, neschimbate)",
+    "remount": "13:04:07 (remontare facuta de operator inainte de pornire)"
+  },
+  "montaj": "V2"
+}

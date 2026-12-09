@@ -1,0 +1,181 @@
+﻿Varianta,Axa,Frecventa_Hz,Coerenta_magnitude_squared
+Telefon aliniat brut,X,0.0,0.9999999999999999
+Telefon aliniat brut,X,0.33402570553236766,0.9999999999999992
+Telefon aliniat brut,X,0.6680514110647353,0.9999999999999999
+Telefon aliniat brut,X,1.002077116597103,0.9999999999999997
+Telefon aliniat brut,X,1.3361028221294706,1.0
+Telefon aliniat brut,X,1.6701285276618383,0.9999999999999999
+Telefon aliniat brut,X,2.004154233194206,0.9999999999999999
+Telefon aliniat brut,X,2.3381799387265736,1.0
+Telefon aliniat brut,X,2.6722056442589412,0.9999999999999998
+Telefon aliniat brut,X,3.006231349791309,0.9999999999999996
+Telefon aliniat brut,X,3.3402570553236766,0.9999999999999997
+Telefon aliniat brut,X,3.674282760856044,0.9999999999999993
+Telefon aliniat brut,X,4.008308466388412,1.0
+Telefon aliniat brut,X,4.342334171920779,1.0
+Telefon aliniat brut,X,4.676359877453147,1.0
+Telefon aliniat brut,X,5.010385582985515,1.0
+Telefon aliniat brut,X,5.3444112885178825,1.0
+Telefon aliniat brut,X,5.67843699405025,1.0
+Telefon aliniat brut,X,6.012462699582618,0.9999999999999997
+Telefon aliniat brut,X,6.346488405114986,1.0
+Telefon aliniat brut,Y,0.0,1.0
+Telefon aliniat brut,Y,0.33402570553236766,1.0
+Telefon aliniat brut,Y,0.6680514110647353,1.0
+Telefon aliniat brut,Y,1.002077116597103,0.9999999999999999
+Telefon aliniat brut,Y,1.3361028221294706,0.9999999999999998
+Telefon aliniat brut,Y,1.6701285276618383,1.0
+Telefon aliniat brut,Y,2.004154233194206,1.0
+Telefon aliniat brut,Y,2.3381799387265736,1.0
+Telefon aliniat brut,Y,2.6722056442589412,1.0
+Telefon aliniat brut,Y,3.006231349791309,0.9999999999999998
+Telefon aliniat brut,Y,3.3402570553236766,1.0
+Telefon aliniat brut,Y,3.674282760856044,0.9999999999999998
+Telefon aliniat brut,Y,4.008308466388412,0.9999999999999996
+Telefon aliniat brut,Y,4.342334171920779,1.0
+Telefon aliniat brut,Y,4.676359877453147,1.0
+Telefon aliniat brut,Y,5.010385582985515,1.0
+Telefon aliniat brut,Y,5.3444112885178825,0.9999999999999994
+Telefon aliniat brut,Y,5.67843699405025,1.0
+Telefon aliniat brut,Y,6.012462699582618,1.0
+Telefon aliniat brut,Y,6.346488405114986,1.0
+Telefon aliniat brut,Z,0.0,1.0
+Telefon aliniat brut,Z,0.33402570553236766,0.9999999999999999
+Telefon aliniat brut,Z,0.6680514110647353,0.9999999999999999
+Telefon aliniat brut,Z,1.002077116597103,0.9999999999999998
+Telefon aliniat brut,Z,1.3361028221294706,0.9999999999999999
+Telefon aliniat brut,Z,1.6701285276618383,1.0
+Telefon aliniat brut,Z,2.004154233194206,0.9999999999999998
+Telefon aliniat brut,Z,2.3381799387265736,0.9999999999999997
+Telefon aliniat brut,Z,2.6722056442589412,1.0
+Telefon aliniat brut,Z,3.006231349791309,1.0
+Telefon aliniat brut,Z,3.3402570553236766,0.9999999999999999
+Telefon aliniat brut,Z,3.674282760856044,0.9999999999999999
+Telefon aliniat brut,Z,4.008308466388412,1.0
+Telefon aliniat brut,Z,4.342334171920779,1.0
+Telefon aliniat brut,Z,4.676359877453147,0.9999999999999998
+Telefon aliniat brut,Z,5.010385582985515,1.0
+Telefon aliniat brut,Z,5.3444112885178825,1.0
+Telefon aliniat brut,Z,5.67843699405025,1.0
+Telefon aliniat brut,Z,6.012462699582618,0.9999999999999993
+Telefon aliniat brut,Z,6.346488405114986,1.0
+Telefon Kabsch SO(3)+bias,X,0.0,0.9999999999999999
+Telefon Kabsch SO(3)+bias,X,0.33402570553236766,0.9999999999999997
+Telefon Kabsch SO(3)+bias,X,0.6680514110647353,0.9999999999999997
+Telefon Kabsch SO(3)+bias,X,1.002077116597103,1.0
+Telefon Kabsch SO(3)+bias,X,1.3361028221294706,1.0
+Telefon Kabsch SO(3)+bias,X,1.6701285276618383,1.0
+Telefon Kabsch SO(3)+bias,X,2.004154233194206,1.0
+Telefon Kabsch SO(3)+bias,X,2.3381799387265736,1.0
+Telefon Kabsch SO(3)+bias,X,2.6722056442589412,0.9999999999999999
+Telefon Kabsch SO(3)+bias,X,3.006231349791309,0.9999999999999996
+Telefon Kabsch SO(3)+bias,X,3.3402570553236766,0.9999999999999999
+Telefon Kabsch SO(3)+bias,X,3.674282760856044,0.9999999999999997
+Telefon Kabsch SO(3)+bias,X,4.008308466388412,1.0
+Telefon Kabsch SO(3)+bias,X,4.342334171920779,0.9999999999999998
+Telefon Kabsch SO(3)+bias,X,4.676359877453147,1.0
+Telefon Kabsch SO(3)+bias,X,5.010385582985515,0.9999999999999998
+Telefon Kabsch SO(3)+bias,X,5.3444112885178825,0.9999999999999999
+Telefon Kabsch SO(3)+bias,X,5.67843699405025,0.9999999999999998
+Telefon Kabsch SO(3)+bias,X,6.012462699582618,0.9999999999999993
+Telefon Kabsch SO(3)+bias,X,6.346488405114986,1.0
+Telefon Kabsch SO(3)+bias,Y,0.0,0.9999999999999998
+Telefon Kabsch SO(3)+bias,Y,0.33402570553236766,1.0
+Telefon Kabsch SO(3)+bias,Y,0.6680514110647353,1.0
+Telefon Kabsch SO(3)+bias,Y,1.002077116597103,1.0
+Telefon Kabsch SO(3)+bias,Y,1.3361028221294706,0.9999999999999993
+Telefon Kabsch SO(3)+bias,Y,1.6701285276618383,1.0
+Telefon Kabsch SO(3)+bias,Y,2.004154233194206,1.0
+Telefon Kabsch SO(3)+bias,Y,2.3381799387265736,1.0
+Telefon Kabsch SO(3)+bias,Y,2.6722056442589412,1.0
+Telefon Kabsch SO(3)+bias,Y,3.006231349791309,1.0
+Telefon Kabsch SO(3)+bias,Y,3.3402570553236766,1.0
+Telefon Kabsch SO(3)+bias,Y,3.674282760856044,1.0
+Telefon Kabsch SO(3)+bias,Y,4.008308466388412,1.0
+Telefon Kabsch SO(3)+bias,Y,4.342334171920779,1.0
+Telefon Kabsch SO(3)+bias,Y,4.676359877453147,1.0
+Telefon Kabsch SO(3)+bias,Y,5.010385582985515,1.0
+Telefon Kabsch SO(3)+bias,Y,5.3444112885178825,0.9999999999999997
+Telefon Kabsch SO(3)+bias,Y,5.67843699405025,1.0
+Telefon Kabsch SO(3)+bias,Y,6.012462699582618,0.9999999999999997
+Telefon Kabsch SO(3)+bias,Y,6.346488405114986,1.0
+Telefon Kabsch SO(3)+bias,Z,0.0,1.0
+Telefon Kabsch SO(3)+bias,Z,0.33402570553236766,1.0
+Telefon Kabsch SO(3)+bias,Z,0.6680514110647353,1.0
+Telefon Kabsch SO(3)+bias,Z,1.002077116597103,1.0
+Telefon Kabsch SO(3)+bias,Z,1.3361028221294706,1.0
+Telefon Kabsch SO(3)+bias,Z,1.6701285276618383,0.9999999999999989
+Telefon Kabsch SO(3)+bias,Z,2.004154233194206,0.9999999999999998
+Telefon Kabsch SO(3)+bias,Z,2.3381799387265736,0.9999999999999996
+Telefon Kabsch SO(3)+bias,Z,2.6722056442589412,0.9999999999999999
+Telefon Kabsch SO(3)+bias,Z,3.006231349791309,1.0
+Telefon Kabsch SO(3)+bias,Z,3.3402570553236766,0.9999999999999997
+Telefon Kabsch SO(3)+bias,Z,3.674282760856044,0.9999999999999992
+Telefon Kabsch SO(3)+bias,Z,4.008308466388412,1.0
+Telefon Kabsch SO(3)+bias,Z,4.342334171920779,1.0
+Telefon Kabsch SO(3)+bias,Z,4.676359877453147,0.999999999999999
+Telefon Kabsch SO(3)+bias,Z,5.010385582985515,1.0
+Telefon Kabsch SO(3)+bias,Z,5.3444112885178825,1.0
+Telefon Kabsch SO(3)+bias,Z,5.67843699405025,0.9999999999999999
+Telefon Kabsch SO(3)+bias,Z,6.012462699582618,0.9999999999999996
+Telefon Kabsch SO(3)+bias,Z,6.346488405114986,1.0
+Telefon gain+offset pe axe,X,0.0,1.0
+Telefon gain+offset pe axe,X,0.33402570553236766,1.0
+Telefon gain+offset pe axe,X,0.6680514110647353,0.9999999999999999
+Telefon gain+offset pe axe,X,1.002077116597103,1.0
+Telefon gain+offset pe axe,X,1.3361028221294706,1.0
+Telefon gain+offset pe axe,X,1.6701285276618383,0.9999999999999998
+Telefon gain+offset pe axe,X,2.004154233194206,1.0
+Telefon gain+offset pe axe,X,2.3381799387265736,0.9999999999999998
+Telefon gain+offset pe axe,X,2.6722056442589412,0.9999999999999996
+Telefon gain+offset pe axe,X,3.006231349791309,0.9999999999999993
+Telefon gain+offset pe axe,X,3.3402570553236766,0.9999999999999994
+Telefon gain+offset pe axe,X,3.674282760856044,0.9999999999999994
+Telefon gain+offset pe axe,X,4.008308466388412,0.9999999999999997
+Telefon gain+offset pe axe,X,4.342334171920779,0.9999999999999998
+Telefon gain+offset pe axe,X,4.676359877453147,1.0
+Telefon gain+offset pe axe,X,5.010385582985515,0.9999999999999999
+Telefon gain+offset pe axe,X,5.3444112885178825,1.0
+Telefon gain+offset pe axe,X,5.67843699405025,1.0
+Telefon gain+offset pe axe,X,6.012462699582618,0.9999999999999997
+Telefon gain+offset pe axe,X,6.346488405114986,1.0
+Telefon gain+offset pe axe,Y,0.0,1.0
+Telefon gain+offset pe axe,Y,0.33402570553236766,0.9999999999999996
+Telefon gain+offset pe axe,Y,0.6680514110647353,1.0
+Telefon gain+offset pe axe,Y,1.002077116597103,0.9999999999999999
+Telefon gain+offset pe axe,Y,1.3361028221294706,1.0
+Telefon gain+offset pe axe,Y,1.6701285276618383,1.0
+Telefon gain+offset pe axe,Y,2.004154233194206,1.0
+Telefon gain+offset pe axe,Y,2.3381799387265736,1.0
+Telefon gain+offset pe axe,Y,2.6722056442589412,0.9999999999999999
+Telefon gain+offset pe axe,Y,3.006231349791309,0.9999999999999999
+Telefon gain+offset pe axe,Y,3.3402570553236766,1.0
+Telefon gain+offset pe axe,Y,3.674282760856044,1.0
+Telefon gain+offset pe axe,Y,4.008308466388412,1.0
+Telefon gain+offset pe axe,Y,4.342334171920779,1.0
+Telefon gain+offset pe axe,Y,4.676359877453147,0.9999999999999998
+Telefon gain+offset pe axe,Y,5.010385582985515,1.0
+Telefon gain+offset pe axe,Y,5.3444112885178825,0.9999999999999998
+Telefon gain+offset pe axe,Y,5.67843699405025,0.9999999999999998
+Telefon gain+offset pe axe,Y,6.012462699582618,0.9999999999999999
+Telefon gain+offset pe axe,Y,6.346488405114986,0.9999999999999994
+Telefon gain+offset pe axe,Z,0.0,1.0
+Telefon gain+offset pe axe,Z,0.33402570553236766,1.0
+Telefon gain+offset pe axe,Z,0.6680514110647353,1.0
+Telefon gain+offset pe axe,Z,1.002077116597103,1.0
+Telefon gain+offset pe axe,Z,1.3361028221294706,1.0
+Telefon gain+offset pe axe,Z,1.6701285276618383,1.0
+Telefon gain+offset pe axe,Z,2.004154233194206,1.0
+Telefon gain+offset pe axe,Z,2.3381799387265736,1.0
+Telefon gain+offset pe axe,Z,2.6722056442589412,1.0
+Telefon gain+offset pe axe,Z,3.006231349791309,1.0
+Telefon gain+offset pe axe,Z,3.3402570553236766,0.9999999999999997
+Telefon gain+offset pe axe,Z,3.674282760856044,0.9999999999999998
+Telefon gain+offset pe axe,Z,4.008308466388412,1.0
+Telefon gain+offset pe axe,Z,4.342334171920779,1.0
+Telefon gain+offset pe axe,Z,4.676359877453147,0.9999999999999996
+Telefon gain+offset pe axe,Z,5.010385582985515,0.9999999999999999
+Telefon gain+offset pe axe,Z,5.3444112885178825,0.9999999999999998
+Telefon gain+offset pe axe,Z,5.67843699405025,1.0
+Telefon gain+offset pe axe,Z,6.012462699582618,1.0
+Telefon gain+offset pe axe,Z,6.346488405114986,0.9999999999999997

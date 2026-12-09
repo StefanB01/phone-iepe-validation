@@ -1,0 +1,15 @@
+{
+  "note": "PCB 356A43 SN LW450477. Fill individual_mV_per_ms2 [X, Y, Z] from the three calibration sheets (convert mV/g to mV/(m/s^2) by dividing by 9.80665). catman used the nominal value on every channel. Leave null until the sheets are checked.",
+  "nominal_mV_per_ms2": 1.0197162,
+  "individual_mV_per_ms2": [
+    1.006,
+    0.989,
+    0.992
+  ],
+  "source": "PCB Calibration Data Cards, SN LW450477, dated 02/11/2026 (11 Feb 2026), checked against the photo on 2 Dec 2026: X 9.87 mV/g (1.006 mV/(m/s^2)), Y 9.70 mV/g (0.989), Z 9.73 mV/g (0.992); output bias 11.3 / 11.2 / 11.3 VDC. The cards give no calibration standard and no uncertainty; those are in the separate PCB Calibration Certificate.",
+  "output_bias_VDC": [
+    11.3,
+    11.2,
+    11.3
+  ]
+}

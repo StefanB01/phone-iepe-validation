@@ -1,0 +1,247 @@
+{
+  "runs": {
+    "M1_T2_r1": {
+      "rc": 0,
+      "folder": "T2_r1_20261128_140251",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 1,
+      "time": "14:04:49",
+      "status": "ok"
+    },
+    "M1_T2_r2": {
+      "rc": 0,
+      "folder": "T2_r2_20261128_140539",
+      "run_status": "complet",
+      "attempt": 2,
+      "mount": 1,
+      "time": "14:07:37",
+      "status": "ok"
+    },
+    "M1_T2_r3": {
+      "rc": 0,
+      "folder": "T2_r3_20261128_140738",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 1,
+      "time": "14:09:36",
+      "status": "ok"
+    },
+    "M1_T3Y_v0.025": {
+      "rc": 0,
+      "folder": "T3Y-v025_r1_20261128_141114",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 1,
+      "time": "14:13:20",
+      "status": "pierdut"
+    },
+    "M1_T3Y_v0.05": {
+      "rc": 0,
+      "folder": "T3Y-v050_r1_20261128_141322",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 1,
+      "time": "14:15:15",
+      "status": "pierdut"
+    },
+    "M2_T2_r4": {
+      "rc": 0,
+      "folder": "T2_r4_20261128_155644",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 2,
+      "time": "15:58:43",
+      "status": "ok"
+    },
+    "M2_T2_r5": {
+      "rc": 0,
+      "folder": "T2_r5_20261128_155844",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 2,
+      "time": "16:00:43",
+      "status": "ok"
+    },
+    "M2_T2_r6": {
+      "rc": 0,
+      "folder": "T2_r6_20261128_160044",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 2,
+      "time": "16:02:42",
+      "status": "ok"
+    },
+    "M2_T3Y_v0.025": {
+      "rc": 0,
+      "folder": "T3Y-v025_r2_20261128_160244",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 2,
+      "time": "16:04:48",
+      "status": "ok"
+    },
+    "M2_T3Y_v0.05": {
+      "rc": 0,
+      "folder": "T3Y-v050_r2_20261128_160450",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 2,
+      "time": "16:06:43",
+      "status": "ok"
+    },
+    "M3_T2_r7": {
+      "rc": 0,
+      "folder": "T2_r7_20261128_161353",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 3,
+      "time": "16:15:51",
+      "status": "ok"
+    },
+    "M3_T2_r8": {
+      "rc": 0,
+      "folder": "T2_r8_20261128_161553",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 3,
+      "time": "16:17:51",
+      "status": "ok"
+    },
+    "M3_T2_r9": {
+      "rc": 0,
+      "folder": "T2_r9_20261128_161752",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 3,
+      "time": "16:19:52",
+      "status": "ok"
+    },
+    "M3_T3Y_v0.025": {
+      "rc": 0,
+      "folder": "T3Y-v025_r3_20261128_161953",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 3,
+      "time": "16:21:58",
+      "status": "ok"
+    },
+    "M3_T3Y_v0.05": {
+      "rc": 0,
+      "folder": "T3Y-v050_r3_20261128_162159",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 3,
+      "time": "16:23:52",
+      "status": "ok"
+    },
+    "M4_T2_r10": {
+      "rc": 0,
+      "folder": "T2_r10_20261128_162603",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 4,
+      "time": "16:28:03",
+      "status": "ok"
+    },
+    "M4_T2_r11": {
+      "rc": 0,
+      "folder": "T2_r11_20261128_162804",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 4,
+      "time": "16:30:08",
+      "status": "ok"
+    },
+    "M4_T2_r12": {
+      "rc": 0,
+      "folder": "T2_r12_20261128_163009",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 4,
+      "time": "16:32:08",
+      "status": "ok"
+    },
+    "M4_T3Y_v0.025": {
+      "rc": 0,
+      "folder": "T3Y-v025_r4_20261128_163209",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 4,
+      "time": "16:34:15",
+      "status": "ok"
+    },
+    "M4_T3Y_v0.05": {
+      "rc": 0,
+      "folder": "T3Y-v050_r4_20261128_163417",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 4,
+      "time": "16:36:09",
+      "status": "ok"
+    },
+    "M5_T2_r13": {
+      "rc": 0,
+      "folder": "T2_r13_20261128_163847",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 5,
+      "time": "16:40:45",
+      "status": "ok"
+    },
+    "M5_T2_r14": {
+      "rc": 0,
+      "folder": "T2_r14_20261128_164046",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 5,
+      "time": "16:42:45",
+      "status": "ok"
+    },
+    "M5_T2_r15": {
+      "rc": 0,
+      "folder": "T2_r15_20261128_164246",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 5,
+      "time": "16:44:44",
+      "status": "ok"
+    },
+    "M5_T3Y_v0.025": {
+      "rc": 0,
+      "folder": "T3Y-v025_r5_20261128_164445",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 5,
+      "time": "16:46:50",
+      "status": "ok"
+    },
+    "M5_T3Y_v0.05": {
+      "rc": 0,
+      "folder": "T3Y-v050_r5_20261128_164651",
+      "run_status": "complet",
+      "attempt": 1,
+      "mount": 5,
+      "time": "16:48:44",
+      "status": "ok"
+    }
+  },
+  "mounts": {
+    "1": {
+      "confirmed": "14:10:52"
+    },
+    "2": {
+      "confirmed": "15:56:06"
+    },
+    "3": {
+      "confirmed": "16:13:15"
+    },
+    "4": {
+      "confirmed": "16:25:26"
+    },
+    "5": {
+      "confirmed": "16:38:09"
+    }
+  },
+  "note": "28 Nov 14:35: CH1 defect (vezi excluse.json); M2 si M3 se refac dupa repararea cablului, M1 T3Y pierdut"
+}

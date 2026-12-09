@@ -1,0 +1,593 @@
+{
+  "algorithm_version": 2,
+  "sources": {
+    "ee_phone": "C:\\Users\\rtyuiop\\PycharmProjects\\Robot\\teste bune\\ee_imu_data_20260715_175926.csv",
+    "quantumx": "C:\\Users\\rtyuiop\\PycharmProjects\\Robot\\teste bune\\test bun.txt"
+  },
+  "parameters": {
+    "minimum_overlap_fraction": 0.75,
+    "coarse_step_seconds": 0.02,
+    "fine_step_seconds": 0.001,
+    "sync_window_seconds": 0.0,
+    "sync_offset_fixed_before_evaluation": true,
+    "sync_strategy": "legacy full-record search",
+    "correlation": "Pearson",
+    "resampling": "nearest original QuantumX sample; no interpolation",
+    "primary_pair": "Phone vs QuantumX",
+    "calibration_training_fraction": 0.7,
+    "activity_window_seconds": 0.5,
+    "activity_threshold_mad": 5.0,
+    "activity_padding_seconds": 0.25,
+    "quantumx_bandwidth_comparisons_hz": [
+      6.0,
+      4.0
+    ],
+    "fir_taps": 301
+  },
+  "alignment": {
+    "reference_frame": "EE axis orientation; Phone is the temporal optimization target",
+    "phone_mapping": [
+      "-Phone_X",
+      "+Phone_Y",
+      "-Phone_Z"
+    ],
+    "quantumx_mapping": [
+      "+QuantumX_CH1",
+      "-QuantumX_CH2",
+      "-QuantumX_CH3"
+    ],
+    "quantumx_shift_seconds": 5.976900208584225,
+    "common_start_seconds": 6.302841901779175,
+    "common_end_seconds": 16.431072473526,
+    "common_duration_seconds": 10.128230571746826,
+    "search_objective": 0.6608054571829117
+  },
+  "activity_trim": {
+    "window_seconds": 0.5,
+    "window_samples": 7,
+    "threshold_mad": 5.0,
+    "padding_seconds": 0.25,
+    "phone_activity_threshold": 0.18583294500863384,
+    "quantumx_activity_threshold": 0.19348953596170432,
+    "start_time_seconds": 6.302841901779175,
+    "end_time_seconds": 16.431072473526,
+    "removed_start_rows": 4,
+    "removed_end_rows": 31
+  },
+  "samples": {
+    "ee_phone_raw": 249,
+    "quantumx_raw": 3881,
+    "common_before_activity_trim": 163,
+    "aligned": 128,
+    "ee_phone_removed": 121,
+    "removed_outside_quantumx_interval": 86,
+    "removed_inactive_start": 4,
+    "removed_inactive_end": 31
+  },
+  "estimated_rates_hz": {
+    "ee_phone": 12.962806488350854,
+    "quantumx": 299.99998575063205
+  },
+  "correlations": [
+    {
+      "Pereche": "EE vs Telefon",
+      "Corelatie_X": 0.4702930964485328,
+      "Corelatie_Y": 0.6634945040319943,
+      "Corelatie_Z": 0.3246654815812074,
+      "Media_corelatiilor": 0.4861510273539114
+    },
+    {
+      "Pereche": "EE vs QuantumX",
+      "Corelatie_X": 0.564724489295172,
+      "Corelatie_Y": 0.7554227868859681,
+      "Corelatie_Z": 0.28169677780108937,
+      "Media_corelatiilor": 0.5339480179940765
+    },
+    {
+      "Pereche": "Telefon vs QuantumX",
+      "Corelatie_X": 0.6718875443974187,
+      "Corelatie_Y": 0.797031944178851,
+      "Corelatie_Z": 0.5200749855495781,
+      "Media_corelatiilor": 0.6629981580419493
+    }
+  ],
+  "activity_envelope_correlations": [
+    {
+      "Fereastra_s": 0.25,
+      "Fereastra_esantioane": 3,
+      "Pereche": "EE vs Telefon",
+      "Corelatie_anvelopa_RMS": 0.7810708953081662
+    },
+    {
+      "Fereastra_s": 0.25,
+      "Fereastra_esantioane": 3,
+      "Pereche": "EE vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.5512968967661618
+    },
+    {
+      "Fereastra_s": 0.25,
+      "Fereastra_esantioane": 3,
+      "Pereche": "Telefon vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.678278940591587
+    },
+    {
+      "Fereastra_s": 0.5,
+      "Fereastra_esantioane": 7,
+      "Pereche": "EE vs Telefon",
+      "Corelatie_anvelopa_RMS": 0.8673473816653016
+    },
+    {
+      "Fereastra_s": 0.5,
+      "Fereastra_esantioane": 7,
+      "Pereche": "EE vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.7031711324081142
+    },
+    {
+      "Fereastra_s": 0.5,
+      "Fereastra_esantioane": 7,
+      "Pereche": "Telefon vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.8299462095910436
+    },
+    {
+      "Fereastra_s": 0.75,
+      "Fereastra_esantioane": 10,
+      "Pereche": "EE vs Telefon",
+      "Corelatie_anvelopa_RMS": 0.9049145905657184
+    },
+    {
+      "Fereastra_s": 0.75,
+      "Fereastra_esantioane": 10,
+      "Pereche": "EE vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.8013256920477837
+    },
+    {
+      "Fereastra_s": 0.75,
+      "Fereastra_esantioane": 10,
+      "Pereche": "Telefon vs QuantumX",
+      "Corelatie_anvelopa_RMS": 0.8829243124032239
+    }
+  ],
+  "phone_to_quantumx_calibration": [
+    {
+      "Axa": "X",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.5027859025700814,
+      "Offset_m_s2": 0.33439592677452445,
+      "Corelatie_Pearson": 0.6518073319853696,
+      "RMSE_brut_m_s2": 0.7157803420753988,
+      "RMSE_calibrat_m_s2": 0.44858455994491064,
+      "NRMSE_calibrat": 0.7583846002986311
+    },
+    {
+      "Axa": "X",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.5027859025700814,
+      "Offset_m_s2": 0.33439592677452445,
+      "Corelatie_Pearson": 0.7368661473624204,
+      "RMSE_brut_m_s2": 0.5600021291162964,
+      "RMSE_calibrat_m_s2": 0.27594035434561937,
+      "NRMSE_calibrat": 0.7174186970108599
+    },
+    {
+      "Axa": "Y",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.7720496814229343,
+      "Offset_m_s2": 0.08282165931125712,
+      "Corelatie_Pearson": 0.8151781260511032,
+      "RMSE_brut_m_s2": 0.23877168747242947,
+      "RMSE_calibrat_m_s2": 0.20907619801315253,
+      "NRMSE_calibrat": 0.5792103441823288
+    },
+    {
+      "Axa": "Y",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.7720496814229343,
+      "Offset_m_s2": 0.08282165931125712,
+      "Corelatie_Pearson": 0.749367201380886,
+      "RMSE_brut_m_s2": 0.2542995159502823,
+      "RMSE_calibrat_m_s2": 0.19625689375789632,
+      "NRMSE_calibrat": 0.7058308147280169
+    },
+    {
+      "Axa": "Z",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.47865461993953945,
+      "Offset_m_s2": -0.09623474182369782,
+      "Corelatie_Pearson": 0.5213732224080996,
+      "RMSE_brut_m_s2": 0.30166344118041544,
+      "RMSE_calibrat_m_s2": 0.23350863413483813,
+      "NRMSE_calibrat": 0.853328754323792
+    },
+    {
+      "Axa": "Z",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.47865461993953945,
+      "Offset_m_s2": -0.09623474182369782,
+      "Corelatie_Pearson": 0.5126609853525058,
+      "RMSE_brut_m_s2": 0.22167414555339604,
+      "RMSE_calibrat_m_s2": 0.16970214699673922,
+      "NRMSE_calibrat": 0.9013567699732786
+    }
+  ],
+  "phone_to_quantumx_rigid_calibration": {
+    "method": "Kabsch / orthogonal Procrustes, rotation constrained to SO(3)",
+    "fit_rows": 89,
+    "validation_rows": 39,
+    "rotation": [
+      [
+        0.9962820995304409,
+        -0.03877173838684185,
+        0.07693328575902185
+      ],
+      [
+        0.04944367385737686,
+        0.9886222237746741,
+        -0.1420613310310174
+      ],
+      [
+        -0.0705499912877555,
+        0.14533702543151616,
+        0.9868636419323675
+      ]
+    ],
+    "determinant": 1.0000000000000004,
+    "bias_m_s2": [
+      0.4055801408113441,
+      0.08744658548819759,
+      -0.12542600425248518
+    ]
+  },
+  "agreement_metrics_validation_only": [
+    {
+      "Varianta": "Telefon aliniat brut",
+      "Axa": "X",
+      "pearson_r": 0.7368661473624205,
+      "lin_ccc": 0.5077853515665779,
+      "rmse_m_s2": 0.5600021291162964,
+      "nrmse_std": 1.4559523152989629,
+      "bland_altman_bias_m_s2": -0.404268440458684,
+      "bland_altman_lower_95_m_s2": -1.1737306896591135,
+      "bland_altman_upper_95_m_s2": 0.3651938087417455
+    },
+    {
+      "Varianta": "Telefon aliniat brut",
+      "Axa": "Y",
+      "pearson_r": 0.749367201380886,
+      "lin_ccc": 0.6906440038746272,
+      "rmse_m_s2": 0.2542995159502823,
+      "nrmse_std": 0.9145790045446812,
+      "bland_altman_bias_m_s2": -0.10818102861425598,
+      "bland_altman_lower_95_m_s2": -0.565155049692697,
+      "bland_altman_upper_95_m_s2": 0.34879299246418505
+    },
+    {
+      "Varianta": "Telefon aliniat brut",
+      "Axa": "Z",
+      "pearson_r": 0.5126609853525056,
+      "lin_ccc": 0.47360892517386216,
+      "rmse_m_s2": 0.22167414555339604,
+      "nrmse_std": 1.1774010839499558,
+      "bland_altman_bias_m_s2": 0.07382486049254504,
+      "bland_altman_lower_95_m_s2": -0.34120964328402836,
+      "bland_altman_upper_95_m_s2": 0.48885936426911847
+    },
+    {
+      "Varianta": "Telefon Kabsch SO(3)+bias",
+      "Axa": "X",
+      "pearson_r": 0.7395315220762392,
+      "lin_ccc": 0.6824914131672795,
+      "rmse_m_s2": 0.3908589692529227,
+      "nrmse_std": 1.0161961743559353,
+      "bland_altman_bias_m_s2": 0.003818295857800412,
+      "bland_altman_lower_95_m_s2": -0.772242839761265,
+      "bland_altman_upper_95_m_s2": 0.7798794314768657
+    },
+    {
+      "Varianta": "Telefon Kabsch SO(3)+bias",
+      "Axa": "Y",
+      "pearson_r": 0.7576637129175753,
+      "lin_ccc": 0.7387574539530678,
+      "rmse_m_s2": 0.22596516231830235,
+      "nrmse_std": 0.8126755272914269,
+      "bland_altman_bias_m_s2": -0.02642101855518619,
+      "bland_altman_lower_95_m_s2": -0.47202478785276997,
+      "bland_altman_upper_95_m_s2": 0.4191827507423976
+    },
+    {
+      "Varianta": "Telefon Kabsch SO(3)+bias",
+      "Axa": "Z",
+      "pearson_r": 0.45198035410122495,
+      "lin_ccc": 0.4339203963115309,
+      "rmse_m_s2": 0.22008274849514642,
+      "nrmse_std": 1.1689485302400937,
+      "bland_altman_bias_m_s2": -0.0502602969854524,
+      "bland_altman_lower_95_m_s2": -0.4757134342777299,
+      "bland_altman_upper_95_m_s2": 0.37519284030682504
+    },
+    {
+      "Varianta": "Telefon gain+offset pe axe",
+      "Axa": "X",
+      "pearson_r": 0.7368661473624204,
+      "lin_ccc": 0.6811506539380285,
+      "rmse_m_s2": 0.27594035434561937,
+      "nrmse_std": 0.7174186970108599,
+      "bland_altman_bias_m_s2": -0.09229218691986449,
+      "bland_altman_lower_95_m_s2": -0.6086502447429465,
+      "bland_altman_upper_95_m_s2": 0.42406587090321746
+    },
+    {
+      "Varianta": "Telefon gain+offset pe axe",
+      "Axa": "Y",
+      "pearson_r": 0.749367201380886,
+      "lin_ccc": 0.7431874750082396,
+      "rmse_m_s2": 0.19625689375789632,
+      "nrmse_std": 0.7058308147280169,
+      "bland_altman_bias_m_s2": -0.03354061938191607,
+      "bland_altman_lower_95_m_s2": -0.4174995157915176,
+      "bland_altman_upper_95_m_s2": 0.3504182770276855
+    },
+    {
+      "Varianta": "Telefon gain+offset pe axe",
+      "Axa": "Z",
+      "pearson_r": 0.5126609853525058,
+      "lin_ccc": 0.4235758530839247,
+      "rmse_m_s2": 0.16970214699673922,
+      "nrmse_std": 0.9013567699732786,
+      "bland_altman_bias_m_s2": -0.04996197214778088,
+      "bland_altman_lower_95_m_s2": -0.37199178687743467,
+      "bland_altman_upper_95_m_s2": 0.27206784258187294
+    }
+  ],
+  "bandwidth_comparison": [
+    {
+      "Varianta": "QuantumX original",
+      "Cutoff_Hz": "fara filtru",
+      "Axa": "X",
+      "Corelatie_Telefon_QX": 0.6718875443974187,
+      "STD_QuantumX_m_s2": 0.5439427261408296,
+      "RMSE_necalibrat_m_s2": 0.6721518983541359,
+      "Gain_calibrare": 0.5027859025700814,
+      "Offset_calibrare_m_s2": 0.33439592677452445,
+      "RMSE_validare_calibrat_m_s2": 0.27594035434561937,
+      "NRMSE_validare_calibrat": 0.7174186970108599
+    },
+    {
+      "Varianta": "QuantumX original",
+      "Cutoff_Hz": "fara filtru",
+      "Axa": "Y",
+      "Corelatie_Telefon_QX": 0.797031944178851,
+      "STD_QuantumX_m_s2": 0.338309050245682,
+      "RMSE_necalibrat_m_s2": 0.2436076872441659,
+      "Gain_calibrare": 0.7720496814229343,
+      "Offset_calibrare_m_s2": 0.08282165931125712,
+      "RMSE_validare_calibrat_m_s2": 0.19625689375789632,
+      "NRMSE_validare_calibrat": 0.7058308147280169
+    },
+    {
+      "Varianta": "QuantumX original",
+      "Cutoff_Hz": "fara filtru",
+      "Axa": "Z",
+      "Corelatie_Telefon_QX": 0.5200749855495781,
+      "STD_QuantumX_m_s2": 0.2523333069078477,
+      "RMSE_necalibrat_m_s2": 0.2797251953753338,
+      "Gain_calibrare": 0.47865461993953945,
+      "Offset_calibrare_m_s2": -0.09623474182369782,
+      "RMSE_validare_calibrat_m_s2": 0.16970214699673922,
+      "NRMSE_validare_calibrat": 0.9013567699732786
+    },
+    {
+      "Varianta": "QuantumX limitat 6 Hz",
+      "Cutoff_Hz": 6.0,
+      "Axa": "X",
+      "Corelatie_Telefon_QX": 0.4265682385117235,
+      "STD_QuantumX_m_s2": 0.1169899172858559,
+      "RMSE_necalibrat_m_s2": 0.8075190751532244,
+      "Gain_calibrare": 0.06905556691829555,
+      "Offset_calibrare_m_s2": 0.36074952065037447,
+      "RMSE_validare_calibrat_m_s2": 0.10618928955673373,
+      "NRMSE_validare_calibrat": 0.9311498564432693
+    },
+    {
+      "Varianta": "QuantumX limitat 6 Hz",
+      "Cutoff_Hz": 6.0,
+      "Axa": "Y",
+      "Corelatie_Telefon_QX": 0.4299260392805395,
+      "STD_QuantumX_m_s2": 0.08532825381411191,
+      "RMSE_necalibrat_m_s2": 0.3532110685736727,
+      "Gain_calibrare": 0.12218118057252064,
+      "Offset_calibrare_m_s2": 0.11033044779925,
+      "RMSE_validare_calibrat_m_s2": 0.05586910895843485,
+      "NRMSE_validare_calibrat": 1.1699385015683061
+    },
+    {
+      "Varianta": "QuantumX limitat 6 Hz",
+      "Cutoff_Hz": 6.0,
+      "Axa": "Z",
+      "Corelatie_Telefon_QX": 0.1258844302761264,
+      "STD_QuantumX_m_s2": 0.05495202506031288,
+      "RMSE_necalibrat_m_s2": 0.3015588056583891,
+      "Gain_calibrare": 0.02674107446038126,
+      "Offset_calibrare_m_s2": -0.09598758771865507,
+      "RMSE_validare_calibrat_m_s2": 0.047625398499461145,
+      "NRMSE_validare_calibrat": 2.3074052000196645
+    },
+    {
+      "Varianta": "QuantumX limitat 4 Hz",
+      "Cutoff_Hz": 4.0,
+      "Axa": "X",
+      "Corelatie_Telefon_QX": 0.39603974649396817,
+      "STD_QuantumX_m_s2": 0.10766478151594194,
+      "RMSE_necalibrat_m_s2": 0.8131862376591112,
+      "Gain_calibrare": 0.06128104255577031,
+      "Offset_calibrare_m_s2": 0.3613463438538842,
+      "RMSE_validare_calibrat_m_s2": 0.09768089609652181,
+      "NRMSE_validare_calibrat": 0.9562954455221667
+    },
+    {
+      "Varianta": "QuantumX limitat 4 Hz",
+      "Cutoff_Hz": 4.0,
+      "Axa": "Y",
+      "Corelatie_Telefon_QX": -0.11578094964540482,
+      "STD_QuantumX_m_s2": 0.015745222254261785,
+      "RMSE_necalibrat_m_s2": 0.38214755223964264,
+      "Gain_calibrare": -0.0052253069354818455,
+      "Offset_calibrare_m_s2": 0.11250680524844088,
+      "RMSE_validare_calibrat_m_s2": 0.014664237217330508,
+      "NRMSE_validare_calibrat": 1.2502050707357406
+    },
+    {
+      "Varianta": "QuantumX limitat 4 Hz",
+      "Cutoff_Hz": 4.0,
+      "Axa": "Z",
+      "Corelatie_Telefon_QX": -0.001311294555602313,
+      "STD_QuantumX_m_s2": 0.0324677672030884,
+      "RMSE_necalibrat_m_s2": 0.3044944481294032,
+      "Gain_calibrare": -0.0031273286337129926,
+      "Offset_calibrare_m_s2": -0.09420184572007792,
+      "RMSE_validare_calibrat_m_s2": 0.04479553515806204,
+      "NRMSE_validare_calibrat": 2.9795052097551347
+    }
+  ],
+  "phone_to_quantumx_6hz_calibration": [
+    {
+      "Axa": "X",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.06905556691829555,
+      "Offset_m_s2": 0.36074952065037447,
+      "Corelatie_Pearson": 0.4480038715482012,
+      "RMSE_brut_m_s2": 0.8761766675935541,
+      "RMSE_calibrat_m_s2": 0.10567220511843341,
+      "NRMSE_calibrat": 0.8940316163748476
+    },
+    {
+      "Axa": "X",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.06905556691829555,
+      "Offset_m_s2": 0.36074952065037447,
+      "Corelatie_Pearson": 0.3695781115062775,
+      "RMSE_brut_m_s2": 0.6231254773401066,
+      "RMSE_calibrat_m_s2": 0.10618928955673373,
+      "NRMSE_calibrat": 0.9311498564432693
+    },
+    {
+      "Axa": "Y",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.12218118057252064,
+      "Offset_m_s2": 0.11033044779925,
+      "Corelatie_Pearson": 0.47899264282325865,
+      "RMSE_brut_m_s2": 0.35521407645300784,
+      "RMSE_calibrat_m_s2": 0.08534065332363175,
+      "NRMSE_calibrat": 0.8778189153357259
+    },
+    {
+      "Axa": "Y",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.12218118057252064,
+      "Offset_m_s2": 0.11033044779925,
+      "Corelatie_Pearson": 0.24941859905892422,
+      "RMSE_brut_m_s2": 0.3485970040265801,
+      "RMSE_calibrat_m_s2": 0.05586910895843485,
+      "NRMSE_calibrat": 1.1699385015683061
+    },
+    {
+      "Axa": "Z",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.02674107446038126,
+      "Offset_m_s2": -0.09598758771865507,
+      "Corelatie_Pearson": 0.13309502601031503,
+      "RMSE_brut_m_s2": 0.32086674654552755,
+      "RMSE_calibrat_m_s2": 0.05935386058708529,
+      "NRMSE_calibrat": 0.9911032812231596
+    },
+    {
+      "Axa": "Z",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.02674107446038126,
+      "Offset_m_s2": -0.09598758771865507,
+      "Corelatie_Pearson": 0.03774780993739828,
+      "RMSE_brut_m_s2": 0.2520170198835912,
+      "RMSE_calibrat_m_s2": 0.047625398499461145,
+      "NRMSE_calibrat": 2.3074052000196645
+    }
+  ],
+  "phone_to_quantumx_4hz_calibration": [
+    {
+      "Axa": "X",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": 0.06128104255577031,
+      "Offset_m_s2": 0.3613463438538842,
+      "Corelatie_Pearson": 0.4273101486135421,
+      "RMSE_brut_m_s2": 0.8812930629678009,
+      "RMSE_calibrat_m_s2": 0.09942436434699442,
+      "NRMSE_calibrat": 0.9041051027905287
+    },
+    {
+      "Axa": "X",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": 0.06128104255577031,
+      "Offset_m_s2": 0.3613463438538842,
+      "Corelatie_Pearson": 0.30364460262017845,
+      "RMSE_brut_m_s2": 0.6308013527536414,
+      "RMSE_calibrat_m_s2": 0.09768089609652181,
+      "NRMSE_calibrat": 0.9562954455221667
+    },
+    {
+      "Axa": "Y",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": -0.0052253069354818455,
+      "Offset_m_s2": 0.11250680524844088,
+      "Corelatie_Pearson": 0.1207207282133777,
+      "RMSE_brut_m_s2": 0.39208016198662116,
+      "RMSE_calibrat_m_s2": 0.016376369677573843,
+      "NRMSE_calibrat": 0.9926865093168296
+    },
+    {
+      "Axa": "Y",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": -0.0052253069354818455,
+      "Offset_m_s2": 0.11250680524844088,
+      "Corelatie_Pearson": 0.12784694681309888,
+      "RMSE_brut_m_s2": 0.3584515938676664,
+      "RMSE_calibrat_m_s2": 0.014664237217330508,
+      "NRMSE_calibrat": 1.2502050707357406
+    },
+    {
+      "Axa": "Z",
+      "Subset": "antrenare",
+      "Randuri": 89,
+      "Gain": -0.0031273286337129926,
+      "Offset_m_s2": -0.09420184572007792,
+      "Corelatie_Pearson": 0.03148724807218332,
+      "RMSE_brut_m_s2": 0.3245329190890025,
+      "RMSE_calibrat_m_s2": 0.029589419786797327,
+      "NRMSE_calibrat": 0.9995041536726302
+    },
+    {
+      "Axa": "Z",
+      "Subset": "validare",
+      "Randuri": 39,
+      "Gain": -0.0031273286337129926,
+      "Offset_m_s2": -0.09420184572007792,
+      "Corelatie_Pearson": 0.03538524996392395,
+      "RMSE_brut_m_s2": 0.25288770379930076,
+      "RMSE_calibrat_m_s2": 0.04479553515806204,
+      "NRMSE_calibrat": 2.9795052097551347
+    }
+  ]
+}

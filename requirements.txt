@@ -1,0 +1,6 @@
+# Analysis (reproduce.py). Checked with Python 3.10.12 and the versions below; the lab ran Python 3.12.14 on Windows 11.
+numpy>=2.0        # checked: 2.2.6
+scipy>=1.11       # checked: 1.15.3 (september_2026 scripts, article/tables_10_11.py)
+matplotlib>=3.8   # checked: 3.10.9 (figures)
+openpyxl>=3.1     # tools/align_correlate_accelerometers.py writes an .xlsx summary
+# Acquisition only (not needed to reproduce the results): kortex_api 2.6.0.post3 (Kinova), pyserial

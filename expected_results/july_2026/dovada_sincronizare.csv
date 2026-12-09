@@ -1,0 +1,10 @@
+﻿Fereastra_s,Fereastra_esantioane,Pereche,Corelatie_anvelopa_RMS
+0.25,3,EE vs Telefon,0.7810708953081662
+0.25,3,EE vs QuantumX,0.5512968967661618
+0.25,3,Telefon vs QuantumX,0.678278940591587
+0.5,7,EE vs Telefon,0.8673473816653016
+0.5,7,EE vs QuantumX,0.7031711324081142
+0.5,7,Telefon vs QuantumX,0.8299462095910436
+0.75,10,EE vs Telefon,0.9049145905657184
+0.75,10,EE vs QuantumX,0.8013256920477837
+0.75,10,Telefon vs QuantumX,0.8829243124032239
