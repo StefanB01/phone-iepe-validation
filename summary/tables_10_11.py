@@ -1,8 +1,8 @@
-"""Tables 10 and 11 of the article: mean amplitude ratio per test set with its 95% t interval, and the
+"""Tables 10 and 11: mean amplitude ratio per test set with its 95% t interval, and the
 uncertainty budget of the ratio for one corrected run.
 
 Written for this repository (the first computation of these two tables was done in an interactive session).
-It reads only the analysis outputs of the lab scripts and checks itself against the published values.
+It reads only the analysis outputs of the lab scripts and checks itself against the reported values.
 
   python tables_10_11.py                 -> the newest outputs of reproduce.py: REPRODUCED_DATA, else
                                             english/lab/data, else original/buletin_testare/date
@@ -95,13 +95,13 @@ sets = [
     ("Final test, V3, horizontal axes", "in the application", [r for r in V3 if r["kind"] != "T3Z"]),
     ("Final test, V3, vertical axis (T3Z)", "in the application", [r for r in V3 if r["kind"] == "T3Z"]),
 ]
-PUBLISHED_10 = [(23, (1.003, .999, 1.007), (1.002, .993, 1.010)), (33, (1.016, 1.014, 1.019), (1.028, 1.023, 1.033)),
+REPORTED_10 = [(23, (1.003, .999, 1.007), (1.002, .993, 1.010)), (33, (1.016, 1.014, 1.019), (1.028, 1.023, 1.033)),
                 (40, (1.000, .997, 1.003), (1.002, .998, 1.007)), (23, (1.012, 1.006, 1.018), (1.024, 1.019, 1.030)),
                 (12, (0.999, .989, 1.008), (1.020, 1.007, 1.034))]
 ok = True
 print("Table 10. Mean amplitude ratio, 95% t interval (run as the unit)")
 print(f"{'Test set':38s} {'Correction':20s} {'Runs':>4s}  {'0.4-20 Hz':22s} {'0.4-50 Hz':22s}")
-for (name, corr, rows), pub in zip(sets, PUBLISHED_10):
+for (name, corr, rows), pub in zip(sets, REPORTED_10):
     cells = []
     for j, b in enumerate(BANDS):
         n, m, lo, hi = ci([r[b] for r in rows]); cells.append(f"{m:.3f} [{lo:.3f}, {hi:.3f}]")
@@ -117,12 +117,12 @@ for b in BANDS:
     s_r, _ = anova([[r[b] for r in V if r["kind"] in ("T2", "T3")] for V in (V1, V2)])
     _, s_L = anova([[r[b] for r in rem_t2 if r["group"] == g] for g in sorted({r["group"] for r in rem_t2})])
     typeA[b] = (100 * s_r, 100 * s_L)
-# Type B bounds a (percent), as derived in Section 4.8 of the article (rectangular, u = a / sqrt(3)):
+# Type B bounds a (percent), as derived in Section 4.8 (rectangular, u = a / sqrt(3)):
 #   noise floors: RMS bias from the rest floors of both instruments at the smallest reference RMS of the runs;
 #   high-pass corner: 0.34 Hz compensation against the 0.40 Hz of the sine runs;
 #   rotation: 0.7 deg (V1 against V2) -> sin(0.7 deg) of the cross-axis signal, 0.67 x the signal along the motion.
 TYPE_B = {"0.4-20.0": {"noise": 0.51, "hp": 0.19, "rot": 0.84}, "0.4-50.0": {"noise": 2.68, "hp": 0.19, "rot": 0.84}}
-PUBLISHED_11 = {"0.4-20.0": (0.76, 0.00, 0.29, 0.11, 0.49, 0.95, 1.9), "0.4-50.0": (1.24, 0.59, 1.54, 0.11, 0.49, 2.13, 4.3)}
+REPORTED_11 = {"0.4-20.0": (0.76, 0.00, 0.29, 0.11, 0.49, 0.95, 1.9), "0.4-50.0": (1.24, 0.59, 1.54, 0.11, 0.49, 2.13, 4.3)}
 print("\nTable 11. Uncertainty budget, one corrected run (relative standard uncertainty, %)")
 for b in BANDS:
     s_r, s_L = typeA[b]; u = {k: a / math.sqrt(3) for k, a in TYPE_B[b].items()}
@@ -130,6 +130,6 @@ for b in BANDS:
     vals = (s_r, s_L, u["noise"], u["hp"], u["rot"], uc, 2 * uc)
     print(f"  {b} Hz: s_r {vals[0]:.2f}  s_L {vals[1]:.2f}  noise {vals[2]:.2f}  HP {vals[3]:.2f}  rotation {vals[4]:.2f}"
           f"  u_c {vals[5]:.2f}  U(k=2) {vals[6]:.1f}")
-    ok &= all(abs(round(x, 2 if i < 6 else 1) - p) < 0.011 for i, (x, p) in enumerate(zip(vals, PUBLISHED_11[b])))
-print("\nCheck against the published Tables 10 and 11:", "OK" if ok else "DIFFERENT (see above)")
+    ok &= all(abs(round(x, 2 if i < 6 else 1) - p) < 0.011 for i, (x, p) in enumerate(zip(vals, REPORTED_11[b])))
+print("\nCheck against the reported Tables 10 and 11:", "OK" if ok else "DIFFERENT (see above)")
 sys.exit(0 if ok else 1)

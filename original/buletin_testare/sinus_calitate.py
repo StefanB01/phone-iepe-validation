@@ -3,7 +3,7 @@ import json, math, sys
 from pathlib import Path
 import numpy as np
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-import analiza_validare as A, analiza_articol as M
+import analiza_validare as A, analiza_principala as M
 from validare_finala_analiza import kind_of, MOTION, corrected_series
 import corector_telefon as C
 an = json.loads((A.DATA / sys.argv[1]).read_text(encoding="utf-8"))

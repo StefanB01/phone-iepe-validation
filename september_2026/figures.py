@@ -1,4 +1,4 @@
-"""Figures for the phone-versus-reference validation article."""
+"""Figures for the phone-versus-reference validation."""
 import os
 import json
 import pickle

@@ -1,4 +1,4 @@
-"""Figures 8-11 of the article (validation runs). Writes figuri_articol/fig8..fig11 .png (300 dpi) and .pdf."""
+"""Figures 8-11 (validation runs). Writes figuri_rezultate/fig8..fig11 .png (300 dpi) and .pdf."""
 import glob, json, sys
 from pathlib import Path
 import matplotlib
@@ -8,7 +8,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import analiza_validare as A
-import analiza_articol as M
+import analiza_principala as M
 import corector_telefon as C
 
 SURFACE = "#fcfcfb"; INK = "#0b0b0b"; SECONDARY = "#52514e"; MUTED = "#898781"
@@ -20,8 +20,8 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["DejaVu Sa
     "xtick.color": MUTED, "ytick.color": MUTED, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5,
     "text.color": INK, "legend.frameon": False, "legend.fontsize": 7.5})
 W = 6.7
-OUT = HERE / "figuri_articol"
-latest = sorted(glob.glob(str(HERE / "date" / "analiza_articol_*")))[-1]
+OUT = HERE / "figuri_rezultate"
+latest = sorted(glob.glob(str(HERE / "date" / "analiza_principala_*")))[-1]
 RES = json.load(open(f"{latest}/results_ref_hp_compensat.json"))
 RESB = json.load(open(f"{latest}/results_ref_brut.json"))
 EDGES = M.EDGES; CENT = [np.sqrt(a * b) for a, b in zip(EDGES[:-1], EDGES[1:])]

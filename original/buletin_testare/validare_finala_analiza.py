@@ -22,7 +22,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import analiza_validare as A  # noqa: E402
-import analiza_articol as M  # noqa: E402
+import analiza_principala as M  # noqa: E402
 import corector_telefon as C  # noqa: E402
 from validare_fir import metrics  # noqa: E402
 

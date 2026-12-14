@@ -12,7 +12,7 @@ correction (also inside the phone application) on mountings that the fit did not
 
 | Folder | Content |
 |---|---|
-| `original/` | The code as it ran in the lab. Only one console message of `ziua_laborator.py` and two text fields of the coefficient files (`corectie_telefon*.json`) were shortened for this repository; the coefficients are unchanged. Names, comments and console messages are in Romanian. `meta.json` of each run gives the SHA-256 prefix of the acquisition scripts it used; these files match. |
+| `original/` | The code as it ran in the lab. For this repository, three scripts and their output names were renamed (`analiza_principala.py`, `figuri_rezultate.py`, `rezultate_tabele.py`), some comments and one console message of `ziua_laborator.py` were shortened, and two text fields of the coefficient files (`corectie_telefon*.json`) were shortened; the computations and the coefficients are unchanged. Names, comments and console messages are in Romanian. `meta.json` of each run gives the SHA-256 prefix of the acquisition scripts it used; these files match. |
 | `english/` | The same code translated into English: file, folder, function and option names, comments, messages and output keys. The computations are not changed. |
 
 Both versions read the same raw records and give the same numbers: `reproduce.py` checks this for each version
@@ -47,27 +47,27 @@ matplotlib version can differ in anti-aliasing only.
 | `july_2026/` (in both) | Logger of the first trial of 15 July 2026 (`ee_imu_monitor.py`). |
 | `september_2026/` (shared) | Development session of 4 September 2026 (Sections 4.1 to 4.5): scripts (English), raw records in `data/`, saved intermediate results in `out/`. |
 | `july_2026/data/` (shared) | Raw records of the first trial (13 Hz logger, Table 6). The analysis is `tools/align_correlate_accelerometers.py`. |
-| `article/` (shared) | Tables 10 and 11, Figures 11 to 15. They read the outputs of either version. |
-| `expected_results/` (shared) | Original outputs used in the article, for comparison. They have the names that the original code wrote. |
+| `summary/` (shared) | Tables 10 and 11, Figures 11 to 15. They read the outputs of either version. |
+| `expected_results/` (shared) | Original outputs of the analysis, for comparison. They have the names that the original code wrote. |
 
-## Article items and the code that gives them
+## Results and the code that gives them
 
 Commands for the English version, from `english/lab/` (the original name is in brackets).
 
-| Article | Script | Output |
+| Item | Script | Output |
 |---|---|---|
 | Table 3 | `phase_slope_v8.py` (september_2026); time base and alignment: saved results `out/timebase.json`, `out/align.pkl` | `out/phase_slope_v8.json` |
 | Table 4, Figure 3 | `restnoise.py`, `figures.py` (september_2026) | `out/restnoise.json`, `fig/fig5_spectra.png` |
 | Table 5, Figures 2 and 4 | `agree.py`, `bootstrap.py`, `figures.py` (september_2026) | `out/agreement_v2.json`, `fig/fig3_overview.png`, `fig/fig4_bland_altman.png` |
 | Figure 5 | `figures.py` (september_2026), from the saved `out/lagcurve.json`, `out/ablation.json` | `fig/fig6_chain.png` |
 | Table 6 | `tools/align_correlate_accelerometers.py` on `july_2026/data`; `agree.py` for the present trial | `validation_agreement_metrics.csv` (`metrici_acord_validare.csv`) |
-| Table 7, Figure 7 | `article_analysis.py extract` and `analyse` (`analiza_articol.py`), `phone_corrector.py build` (`corector_telefon.py`), `article_figures.py` (`figuri_articol.py`) | `data/article_analysis_<time>/results_ref_hp_compensated.json`, `article_figures/fig8_band_gains.png` |
-| Table 8, Figures 8 to 10 | `fir_validation.py run` and `report` (`validare_fir.py`), `article_figures.py` | `data/fir_validation_<time>.json`, `article_figures/fig9..fig11*.png` |
-| Table 9, Figure 11 | `final_test_analysis.py data/final_test_20261202.json` (V1) and `..._V2.json` (V2) (`validare_finala_analiza.py`); `article/fig11_final_V1V2.py` | `data/final_test_analysis_<time>.json` |
-| Tables 10 and 11 | `article/tables_10_11.py` | printed; checked against the published values |
+| Table 7, Figure 7 | `main_analysis.py extract` and `analyse` (`analiza_principala.py`), `phone_corrector.py build` (`corector_telefon.py`), `result_figures.py` (`figuri_rezultate.py`) | `data/main_analysis_<time>/results_ref_hp_compensated.json`, `result_figures/fig8_band_gains.png` |
+| Table 8, Figures 8 to 10 | `fir_validation.py run` and `report` (`validare_fir.py`), `result_figures.py` | `data/fir_validation_<time>.json`, `result_figures/fig9..fig11*.png` |
+| Table 9, Figure 11 | `final_test_analysis.py data/final_test_20261202.json` (V1) and `..._V2.json` (V2) (`validare_finala_analiza.py`); `summary/fig11_final_V1V2.py` | `data/final_test_analysis_<time>.json` |
+| Tables 10 and 11 | `summary/tables_10_11.py` | printed; checked against the reported values |
 | Table 12 | `sine_quality.py <V2 analysis>` (`sinus_calitate.py`) | `data/sine_quality_V2.json` |
-| Table 13, Figure 14 | `vertical_correction.py data/remountings_vertical_20261204.json` (`corectie_verticala.py`), `vertical_calibration_figure.py` (`figura_calibrare_verticala.py`), `article/fig14_fig15.py` | `data/vertical_correction_<time>.json` |
-| Table 14, Figures 12, 13, 15 | `final_test_analysis.py data/final_test_20261204_V3.json` with `LAB_CORRECTION=phone_correction_vertical.json` (original: `LAB_CORECTIE=corectie_telefon_verticala.json`); `article/fig12_fig13.py`, `article/fig14_fig15.py` | `data/final_test_analysis_<time>.json` |
+| Table 13, Figure 14 | `vertical_correction.py data/remountings_vertical_20261204.json` (`corectie_verticala.py`), `vertical_calibration_figure.py` (`figura_calibrare_verticala.py`), `summary/fig14_fig15.py` | `data/vertical_correction_<time>.json` |
+| Table 14, Figures 12, 13, 15 | `final_test_analysis.py data/final_test_20261204_V3.json` with `LAB_CORRECTION=phone_correction_vertical.json` (original: `LAB_CORECTIE=corectie_telefon_verticala.json`); `summary/fig12_fig13.py`, `summary/fig14_fig15.py` | `data/final_test_analysis_<time>.json` |
 | Section 4.10, checks of the method (rigid-body term, pairing) | `t4_lever_arm.py`, `t4_rotation_effect.py`, `pairing_check.py`, `ratio_without_pairing.py` (`t4_brat_parghie.py`, `t4_efect_validare.py`, `imperechere.py`, `amplitudine_nativa.py`) | `data/t4_*.json`, `data/pairing_check.json`, `data/ratio_without_pairing_*.json` |
 | Clamp resonance (T7) | `analyze_T7.py ../../original/buletin_testare/date/T7_r1_20261127_161145` | `data/T7_r1_20261127_161145/results_T7.json` (the original code writes into the run folder) |
 
@@ -90,7 +90,7 @@ One folder per run in `original/buletin_testare/date/`, named `<code>_r<run>_<da
 - `sinus_<time>/`: sine runs (T8) only: commanded sine (`commands.csv`), arm feedback, plan.
 - `logger_console.txt`: console output of the logger.
 
-Run codes (Table 2 of the article): T0 rest; T2 long line along the X axis of the base; T3 lines at 0.025 to
+Run codes (Table 2): T0 rest; T2 long line along the X axis of the base; T3 lines at 0.025 to
 0.20 m/s (`v025` = 0.025 m/s, `opriri` = with stops); T3Y lateral line; T3Z vertical line; T4 rotation of the
 last joint; T7 taps on the mount; T8 sines at 1, 2 and 3 Hz along one base axis. Suffix `S`: series of
 27 November (one mounting, test set); `V`: final tests with the correction in the phone application (V1, V2 on
@@ -148,18 +148,18 @@ person at the emergency stop.
 - Changes made for this repository, all marked in the files: `september_2026/pipeline.py` reads the raw files from
   `september_2026/data/`; `september_2026/figures.py` reads the `july` block from `out/RESULTS_v2.json`, because the
   earlier `RESULTS.json` was not kept; `september_2026/make_data_pkl.py` is new and rebuilds `out/data.pkl` from
-  the raw files (the September scripts start from that file); the scripts in `article/` read the analysis outputs
+  the raw files (the September scripts start from that file); the scripts in `summary/` read the analysis outputs
   through `reproduced/<version>/input_map.json`. In `english/`, the analysis reads the run folders from
   `original/buletin_testare/date/`, and `analyze_T7.py` writes its results to `lab/data/<run>/` and not into the
   run folder.
 - Not scripted: in the September session, the search for the time shift and the drift (`out/align.pkl`) and the
   tests of the time base, lag tolerance and rate reduction (`out/timebase.json`, `out/lagcurve.json`,
   `out/ablation.json`) were made in an interactive session. Their results are kept and the scripts start from
-  them. `article/tables_10_11.py` and `article/fig11_final_V1V2.py` were written again for this repository from
-  the analysis outputs; both reproduce the published values. The Type B bounds of Table 11 are entered as stated
+  them. `summary/tables_10_11.py` and `summary/fig11_final_V1V2.py` were written again for this repository from
+  the analysis outputs; both reproduce the reported values. The Type B bounds of Table 11 are entered as stated
   in Section 4.8, so their standard uncertainties can differ from the table by 0.01 in the last digit.
 - `final_test_analysis.py` takes 2 to 3 minutes per mounting. `analyze_T7.py` ends with exit code 3 because its
-  first-resonance rule is not met on all axes; the article discusses this result (Section 5).
+  first-resonance rule is not met on all axes; this result is discussed with the results.
 - The version of the final-test analysis used for V3 adds one check (application output against the offline
   filter, maximum difference 1e-9 m/s²) that the V1 and V2 outputs in `expected_results/` do not have.
 

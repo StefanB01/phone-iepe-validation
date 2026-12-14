@@ -4,7 +4,7 @@ import csv, json, sys, itertools
 from pathlib import Path
 import numpy as np
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-import analiza_validare as A, analiza_articol as M
+import analiza_validare as A, analiza_principala as M
 from validare_finala_analiza import kind_of, MOTION
 D = np.diag(M.sens_factors()[0])
 t4 = json.loads((A.DATA / "t4_parghie.json").read_text())

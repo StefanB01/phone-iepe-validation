@@ -1,6 +1,6 @@
 """Band correction of the phone accelerometer (phone frame), as one linear-phase FIR filter per axis.
 
-  corector_telefon.py build [results_json]   -> corectie_telefon.json (gains, taps, delay), from analiza_articol
+  corector_telefon.py build [results_json]   -> corectie_telefon.json (gains, taps, delay), from analiza_principala
   corector_telefon.py check                  -> frequency response of the taps against the band gains
 
 The same taps are used offline (this module, zero-phase: the output is shifted back by the delay) and on the
@@ -73,7 +73,7 @@ def response(taps, f, fs=FS):
 
 def build(results=None):
     if results is None:
-        results = sorted(glob.glob(str(HERE / "date" / "analiza_articol_*" / "results_ref_hp_compensat.json")))[-1]
+        results = sorted(glob.glob(str(HERE / "date" / "analiza_principala_*" / "results_ref_hp_compensat.json")))[-1]
     r = json.loads(Path(results).read_text(encoding="utf-8"))
     G = fill_gains(r["gains_phone_frame"]["G"])
     taps = design(G)
@@ -82,7 +82,7 @@ def build(results=None):
     doc = {"version": time.strftime("%Y-%m-%d %H:%M"), "source": str(Path(results).resolve().relative_to(HERE)),
            "frame": "phone axes x, y, z (Android TYPE_ACCELEROMETER)", "fs_hz": FS, "edges_hz": EDGES,
            "gains": G.tolist(), "n_taps": NTAPS, "delay_samples": (NTAPS - 1) // 2,
-           "validated": "horizontal axis along the motion, 0.4-20 Hz (see the article); z and > 20 Hz not validated",
+           "validated": "horizontal axis along the motion, 0.4-20 Hz; z and > 20 Hz not validated",
            "flags": r["flags"], "taps": taps.tolist()}
     OUT.write_text(json.dumps(doc), encoding="utf-8")
     print("scris", OUT.name, "castiguri (x y z):")

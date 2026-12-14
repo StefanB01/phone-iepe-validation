@@ -4,7 +4,7 @@ import csv, glob, json, math, sys
 from pathlib import Path
 import numpy as np
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-import analiza_validare as A, analiza_articol as M
+import analiza_validare as A, analiza_principala as M
 D = np.diag(M.sens_factors()[0]); BAND = (0.4, 10.0)
 def rotation_from(folder):
     run = A.prepare(folder); r2 = M.with_ref(run, True, M.FC_DEFAULT)

@@ -3,7 +3,7 @@ import json, sys
 from pathlib import Path
 import numpy as np
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-import analiza_validare as A, analiza_articol as M, corector_telefon as C
+import analiza_validare as A, analiza_principala as M, corector_telefon as C
 from validare_finala_analiza import kind_of, MOTION, corrected_series
 from validare_fir import metrics
 D = np.diag(M.sens_factors()[0]); taps, _ = C.load(); res = []

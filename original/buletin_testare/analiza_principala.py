@@ -1,7 +1,7 @@
-"""Analysis for the article: band correction of the phone, calibrated on the five remountings (28 Nov 2026).
+"""Main analysis: band correction of the phone, calibrated on the five remountings (28 Nov 2026).
 
-  article_analysis.py extract   [repeat until it says "complete"]  -> data/article_cache.pkl
-  article_analysis.py analyse                                       -> data/article_analysis_<time>/
+  analiza_principala.py extract   [repeat until it says "complet"]  -> date/cache_analiza.pkl
+  analiza_principala.py analyse                                      -> date/analiza_principala_<time>/
 
 Everything is in the PHONE frame (x, y, z of the phone), so the coefficients can be used on another robot.
 The reference is rotated into the phone frame with the rotation of its own mounting (Kabsch, 0.4-20 Hz, from the
@@ -9,7 +9,7 @@ T2 runs of that mounting; a pure rotation, no gain).
 
 Reference chain corrections (both reported, flags in the output):
   * sensitivity: catman used the nominal 980.7 m/s^2/V (10 mV/g) on every channel; the individual values from
-    the calibration sheets go in reference_sensitivities.json (factor = nominal / individual, per reference axis);
+    the calibration sheets go in sensibilitati_referinta.json (factor = nominal / individual, per reference axis);
   * analog high-pass of the IEPE chain (first order, fc fitted from the T8 phase): optional inverse filter.
 
 Calibration (coefficients): bands >= 5 Hz from the remounting runs (T2 x 15, T3Y x 8), median over runs and
@@ -31,14 +31,14 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import validation_analysis as A  # noqa: E402
+import analiza_validare as A  # noqa: E402
 
 EDGES = [0.4, 2.5, 5.0, 7.5, 10.0, 14.0, 20.0, 28.0, 40.0, 50.0]
 BANDS = list(zip(EDGES[:-1], EDGES[1:]))
 BROAD = (0.4, 20.0)
 TARGET, SNR_MIN = 0.07, 3.0
-CACHE = A.DATA / "article_cache.pkl"
-SENS_FILE = HERE / "reference_sensitivities.json"
+CACHE = A.DATA / "cache_analiza.pkl"
+SENS_FILE = HERE / "sensibilitati_referinta.json"
 FC_DEFAULT = 0.34
 
 
@@ -82,13 +82,13 @@ def rest_cov(run, band):
 
 
 def run_list():
-    prog = json.loads(Path(sorted(glob.glob(str(A.DATA / "remountings_2*.json")))[-1]).read_text(encoding="utf-8"))
+    prog = json.loads(Path(sorted(glob.glob(str(A.DATA / "remontari_2*.json")))[-1]).read_text(encoding="utf-8"))
     out = []
     for rid, rec in prog["runs"].items():
         if rec.get("status") == "ok":
             kind = "T2" if "_T2_" in rid else ("T3Y-v025" if "0.025" in rid else "T3Y-v050")
             out.append({"id": rid, "group": f"M{rec['mount']}", "kind": kind, "folder": rec["folder"], "set": "remount"})
-    for tag in ("T2S", "T3S-v025", "T3S-v050", "T3S-v100", "T3S-v200", "T3S-opriri"):  # "opriri" (stops) kept: it is part of the recorded run-folder names
+    for tag in ("T2S", "T3S-v025", "T3S-v050", "T3S-v100", "T3S-v200", "T3S-opriri"):
         for n, f in A.runs_of(tag):
             out.append({"id": f"{tag}_r{n}", "group": "S", "kind": tag, "folder": f.name, "set": "series"})
     for ax in "xyz":
@@ -123,9 +123,9 @@ def extract():
     todo = [r for r in run_list() if r["folder"] not in cache]
     for r in todo:
         if time.time() - t0 > 135:
-            print(f"pause: {len(todo) - todo.index(r)} runs left; run extract again", flush=True)
+            print(f"pauza: mai sunt {len(todo) - todo.index(r)} rulari; ruleaza din nou extract", flush=True)
             return
-        run = A.prepare(A.RUNS / r["folder"])
+        run = A.prepare(A.DATA / r["folder"])
         rec = {"meta": r, "fs": run["phone"]["info"]["rate_hz"]}
         if r["set"] == "sine":
             rec["sine"] = {c: sine_fits(run, c, FC_DEFAULT) for c in (False, True)}
@@ -144,7 +144,7 @@ def extract():
         cache[r["folder"]] = rec
         CACHE.write_bytes(pickle.dumps(cache))
         print("  ", r["id"], f"{time.time() - t0:.0f} s", flush=True)
-    print(f"complete: {len(cache)} runs in cache", flush=True)
+    print(f"complet: {len(cache)} rulari in cache", flush=True)
 
 
 # ---------------------------------------------------------------- step 2
@@ -312,27 +312,27 @@ def analyse(comp=True):
 
 
 def main_analyse():
-    out = A.DATA / f"article_analysis_{time.strftime('%Y%m%d_%H%M%S')}"
+    out = A.DATA / f"analiza_principala_{time.strftime('%Y%m%d_%H%M%S')}"
     out.mkdir()
     summary = {}
     for comp in (False, True):
         res, lomo, series = analyse(comp)
-        tag = "ref_hp_compensated" if comp else "ref_raw"
+        tag = "ref_hp_compensat" if comp else "ref_brut"
         (out / f"results_{tag}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
         (out / f"rows_{tag}.json").write_text(json.dumps({"lomo": lomo, "series": series}), encoding="utf-8")
         summary[tag] = res
         print(f"\n===== {tag} =====")
-        print("rotation relative to M1 (degrees):", {k: round(v, 2) for k, v in res["rotation_deg_vs_M1"].items()})
+        print("rotatie fata de M1 (grade):", {k: round(v, 2) for k, v in res["rotation_deg_vs_M1"].items()})
         G = np.array(res["gains_phone_frame"]["G"]); sd = np.array(res["gains_phone_frame"]["sd_across_mounts"])
-        print("gains (phone frame x y z) +- SD between mountings:")
+        print("castiguri (cadrul telefonului x y z) +- SD intre montaje:")
         for i, b in enumerate(BANDS):
             print(f"  {b[0]:>4}-{b[1]:<4}: " + "  ".join(f"{G[i, k]:.3f}+-{sd[i, k]:.3f}" for k in range(3)))
         print("LOMO in 7%:", {k: v for k, v in res["lomo"].items() if k != "table"},
-              "| single gain:", res["lomo_single_gain"])
-        print("series 27 Nov within 7%:", {k: v for k, v in res["series"].items() if not k.startswith("table")})
+              "| castig unic:", res["lomo_single_gain"])
+        print("seria 27 nov in 7%:", {k: v for k, v in res["series"].items() if not k.startswith("table")})
         if res["t8"].get("fc_from_phase_hz"):
-            print("fc from the T8 phase:", round(res["t8"]["fc_from_phase_hz"]["median"], 3))
-    print("\nresults:", out.name)
+            print("fc din faza T8:", round(res["t8"]["fc_from_phase_hz"]["median"], 3))
+    print("\nrezultate:", out.name)
 
 
 if __name__ == "__main__":

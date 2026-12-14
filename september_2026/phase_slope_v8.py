@@ -1,6 +1,6 @@
 """Alignment check 2 for the v8 manuscript: residual delay from the phase slope.
 
-Implements the estimator as the article writes it (Section 3.4):
+Implements the estimator as written in Section 3.4:
     phi(f_k) = arg G_rp(f_k),  G_rp = Welch cross-spectrum, conj(R) * P
     phi(f_k) ~ phi0 - 2 pi f_k tau                (weighted least squares, 5-40 Hz)
     w_k = gamma2(f_k) / (1 - gamma2(f_k))         (inverse variance of the phase estimate)

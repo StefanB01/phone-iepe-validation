@@ -2,7 +2,7 @@ import json, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-# Figures 12 to 15 of the article (final tests V1, V2, V3 and the vertical calibration).
+# Figures 12 to 15 (final tests V1, V2, V3 and the vertical calibration).
 # Inputs: the analysis files of the lab scripts. By default the files from the original analysis in
 # expected_results/analysis/; after reproduce.py, the newly computed files (reproduced/<version>/input_map.json).
 import os, json as _json
@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the input map of reproduce.py (REPRODUCED_MAP, else the English run, else the original run)
 _MAP = os.environ.get("REPRODUCED_MAP") or next((p for p in (os.path.join(ROOT, "reproduced", v, "input_map.json")
                                                 for v in ("english", "original")) if os.path.exists(p)), "")
-OUT = os.path.join(ROOT, "article", "out"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(ROOT, "summary", "out"); os.makedirs(OUT, exist_ok=True)
 def F(name):
     """Path of an analysis file: the reproduced one if reproduce.py made it, else the original."""
     if os.path.exists(_MAP):

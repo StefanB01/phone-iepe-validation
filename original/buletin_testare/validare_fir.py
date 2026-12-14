@@ -5,7 +5,7 @@
 
 Remounting runs: taps built from the gains of the OTHER mountings (leave one mounting out).
 27 Nov series: the final taps (corectie_telefon.json). Reference: high-pass compensated, rotated into the phone
-frame with the rotation of its mounting (from analiza_articol results).
+frame with the rotation of its mounting (from analiza_principala results).
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import analiza_validare as A  # noqa: E402
-import analiza_articol as M  # noqa: E402
+import analiza_principala as M  # noqa: E402
 import corector_telefon as C  # noqa: E402
 
 CACHE = A.DATA / "validare_fir_cache.json"
@@ -42,7 +42,7 @@ def metrics(ph, rf):
 
 
 def run():
-    res_file = sorted(glob.glob(str(A.DATA / "analiza_articol_*" / "results_ref_hp_compensat.json")))[-1]
+    res_file = sorted(glob.glob(str(A.DATA / "analiza_principala_*" / "results_ref_hp_compensat.json")))[-1]
     res = json.loads(Path(res_file).read_text(encoding="utf-8"))
     final_taps, _ = C.load()
     lomo_taps = {g: C.design(C.fill_gains(G)) for g, G in res["lomo_gains"].items()}

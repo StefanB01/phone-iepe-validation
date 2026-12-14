@@ -14,7 +14,7 @@ original/buletin_testare/date/*
 
 # Outputs of reproduce.py (English version: english/lab/data, except the progress files kept below)
 reproduced/
-article/out/
+summary/out/
 english/lab/data/*
 !english/lab/data/remountings_20261128.json
 !english/lab/data/remountings_vertical_20261204.json
@@ -24,12 +24,12 @@ english/lab/data/*
 !english/lab/data/autonomous_series_20261127.json
 !english/lab/data/excluded.json
 !english/lab/data/run_log.csv
-original/buletin_testare/figuri_articol/*
-!original/buletin_testare/figuri_articol/.gitkeep
-english/lab/article_figures/*
-!english/lab/article_figures/.gitkeep
-original/buletin_testare/rezultate_articol.md
-english/lab/article_results.md
+original/buletin_testare/figuri_rezultate/*
+!original/buletin_testare/figuri_rezultate/.gitkeep
+english/lab/result_figures/*
+!english/lab/result_figures/.gitkeep
+original/buletin_testare/rezultate_tabele.md
+english/lab/result_tables.md
 september_2026/fig/
 september_2026/out/*
 !september_2026/out/align.pkl

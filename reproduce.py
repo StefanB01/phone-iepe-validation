@@ -1,10 +1,10 @@
-"""Re-run the whole analysis of the article from the raw records and compare every output with the
+"""Re-run the whole analysis from the raw records and compare every output with the
 original results in expected_results/.
 
   python reproduce.py                      English code (english/), all steps
   python reproduce.py --version original   the code as it ran in the lab (original/, Romanian names)
   python reproduce.py --restart            forget the finished steps of this version and start again
-  python reproduce.py --only S             run one group: lab, article, september, july, compare
+  python reproduce.py --only S             run one group: lab, summary, september, july, compare
 
 Needs the raw records in original/buletin_testare/date (python unpack_data.py, see README, "Data").
 Both versions read the same raw records. Run time: 20 to 40 minutes per version. A finished step is not
@@ -43,8 +43,8 @@ ENV = dict(os.environ, MPLBACKEND="Agg", PYTHONIOENCODING="utf-8", PYTHONUTF8="1
 NAMES = {
     "original": dict(
         lab=ROOT / "original" / "buletin_testare", data="date", until="complet",
-        article="analiza_articol", corrector="corector_telefon", fir="validare_fir", results="rezultate_articol",
-        figures="figuri_articol", final="validare_finala_analiza", vertical="corectie_verticala",
+        main="analiza_principala", corrector="corector_telefon", fir="validare_fir", results="rezultate_tabele",
+        figures="figuri_rezultate", final="validare_finala_analiza", vertical="corectie_verticala",
         vfig="figura_calibrare_verticala", vfig_done="Figura:", sine="sinus_calitate", t4="t4_brat_parghie",
         t4_out="t4_parghie", t4e="t4_efect_validare", pair="imperechere", ratio="amplitudine_nativa",
         corr_file="corectie_telefon.json", corr_vertical="corectie_telefon_verticala.json", corr_env="LAB_CORECTIE",
@@ -54,8 +54,8 @@ NAMES = {
         july=("metrici_acord_validare.csv", "corelatii_pearson.csv", "coerenta_spectrala_validare.csv")),
     "english": dict(
         lab=ROOT / "english" / "lab", data="data", until="complete",
-        article="article_analysis", corrector="phone_corrector", fir="fir_validation", results="article_results",
-        figures="article_figures", final="final_test_analysis", vertical="vertical_correction",
+        main="main_analysis", corrector="phone_corrector", fir="fir_validation", results="result_tables",
+        figures="result_figures", final="final_test_analysis", vertical="vertical_correction",
         vfig="vertical_calibration_figure", vfig_done="Figure:", sine="sine_quality", t4="t4_lever_arm",
         t4_out="t4_lever_arm", t4e="t4_rotation_effect", pair="pairing_check", ratio="ratio_without_pairing",
         corr_file="phone_correction.json", corr_vertical="phone_correction_vertical.json", corr_env="LAB_CORRECTION",
@@ -121,13 +121,13 @@ def step(st, name, fn):
 
 # ----------------------------------------------------------------------------------------------- lab steps
 def s_extract(st):
-    run([py("article"), "extract"], LAB, until=N["until"])
+    run([py("main"), "extract"], LAB, until=N["until"])
 
 
 def s_analyse(st):
-    before = set(DATA.glob(f"{N['article']}_*"))
-    run([py("article"), "analyse"], LAB)
-    st["map"]["analiza_articol_20261201_163340"] = str(new_files(before, f"{N['article']}_*")[-1])
+    before = set(DATA.glob(f"{N['main']}_*"))
+    run([py("main"), "analyse"], LAB)
+    st["map"]["analiza_principala_20261201_163340"] = str(new_files(before, f"{N['main']}_*")[-1])
 
 
 def s_build(st):
@@ -137,7 +137,7 @@ def s_build(st):
     shutil.copy2(orig, keep)
     before = set(LAB.glob("*" + N["old_suffix"]))
     try:
-        run([py("corrector"), "build", Path(st["map"]["analiza_articol_20261201_163340"]) / N["res_comp"]], LAB)
+        run([py("corrector"), "build", Path(st["map"]["analiza_principala_20261201_163340"]) / N["res_comp"]], LAB)
         shutil.copy2(orig, OUT / "coefficients.rebuilt.json")
     finally:
         shutil.copy2(keep, orig)
@@ -194,16 +194,16 @@ def s_checks(st):
     for tag, f in (("V1", v1), ("V2", v2)):
         run([py("ratio"), f], LAB)
         st["map"][f"amplitudine_nativa_{Path(ORIG_FINAL[tag]).stem}.json"] = str(DATA / f"{N['ratio']}_{Path(f).stem}.json")
-    run(["analyze_T7.py", RAW / T7_RUN], LAB, ok_codes=(0, 3))   # exit 3: its first-resonance rule is not met on all axes (reported in the article)
+    run(["analyze_T7.py", RAW / T7_RUN], LAB, ok_codes=(0, 3))   # exit 3: its first-resonance rule is not met on all axes (reported with the results)
     t7 = (RAW if VERSION == "original" else DATA) / T7_RUN      # the English version writes to lab/data/<run>
     st["map"][f"{T7_RUN}/results_T7.json"] = str(t7 / "results_T7.json")
 
 
 # ----------------------------------------------------------------------------------------------- other groups
-def s_article(st):
+def s_summary(st):
     env = dict(ENV, REPRODUCED_MAP=str(OUT / "input_map.json"), REPRODUCED_DATA=str(DATA))
     for s in ("tables_10_11.py", "fig11_final_V1V2.py", "fig12_fig13.py", "fig14_fig15.py"):
-        out = run([ROOT / "article" / s], ROOT, env=env)
+        out = run([ROOT / "summary" / s], ROOT, env=env)
         if s == "tables_10_11.py":
             (OUT / "tables_10_11.txt").write_text(out, encoding="utf-8")
 
@@ -223,7 +223,7 @@ def s_july(st):
 
 # ----------------------------------------------------------------------------------------------- comparison
 # Text and provenance fields. "summary" is the printed text of the final-test analysis: the version used for the
-# article adds one line (the check of the application output against the offline filter) that V1 and V2 did not have.
+# final results adds one line (the check of the application output against the offline filter) that V1 and V2 did not have.
 IGNORE = {"created", "time", "generated", "version", "source", "progress", "coefficients", "sources", "summary"}
 
 
@@ -309,8 +309,8 @@ def s_compare(st):
 
     a = "analysis/"
     for t, new in (("ref_hp_compensat", N["res_comp"]), ("ref_brut", N["res_raw"])):
-        add(f"Band gains and offline checks ({t}), Tables 7-8", a + f"analiza_articol_20261201_163340/results_{t}.json",
-            Path(m["analiza_articol_20261201_163340"]) / new if "analiza_articol_20261201_163340" in m else None)
+        add(f"Band gains and offline checks ({t}), Tables 7-8", a + f"analiza_principala_20261201_163340/results_{t}.json",
+            Path(m["analiza_principala_20261201_163340"]) / new if "analiza_principala_20261201_163340" in m else None)
     # coefficient file: taps of the rebuilt file against the file loaded in the phone
     reb = json.load(open(OUT / "coefficients.rebuilt.json")); org = json.load(open(LAB / N["corr_file"]))
     same = reb["taps"] == org["taps"] and reb["gains"] == org["gains"]
@@ -344,8 +344,8 @@ def s_compare(st):
         add(f"Ratio without pairing, {tag}", a + k, m.get(k))
     add("Clamp resonance (T7)", a + f"{T7_RUN}/results_T7.json", m.get(f"{T7_RUN}/results_T7.json"))
     t = (OUT / "tables_10_11.txt").read_text(encoding="utf-8") if (OUT / "tables_10_11.txt").exists() else ""
-    ok = "Check against the published Tables 10 and 11: OK" in t; ok_all &= ok
-    lines.append(f"| Tables 10 and 11 (article/tables_10_11.py) | published values | - | {'same' if ok else 'DIFFERENT'} |")
+    ok = "Check against the reported Tables 10 and 11: OK" in t; ok_all &= ok
+    lines.append(f"| Tables 10 and 11 (summary/tables_10_11.py) | reported values | - | {'same' if ok else 'DIFFERENT'} |")
     s = ROOT / "september_2026" / "out"; e = "september_2026/"
     for f, label in (("agreement_v2.json", "Development session, Table 5"), ("restnoise.json", "Noise floors and coherence, Table 4"),
                      ("notch_check.json", "Notch check"), ("sensitivity.json", "General linear map check"),
@@ -355,7 +355,7 @@ def s_compare(st):
         add(f"First trial (15 July), Table 6: {g}", "july_2026/" + f, OUT / "july_2026" / g, kind="csv")
     figs = f"{LAB.relative_to(ROOT).as_posix()}/{N['figures']}"
     lines += ["", "Result: " + ("ALL CHECKS PASSED" if ok_all else "SOME CHECKS DIFFER (see the table)"), "",
-              f"Figures: {figs} (Figures 7-10), article/out (Figures 11-15),",
+              f"Figures: {figs} (Figures 7-10), summary/out (Figures 11-15),",
               "september_2026/fig (Figures 2-5). Compare them with expected_results/figures."]
     (OUT / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
@@ -367,7 +367,7 @@ GROUPS = {
             ("tables_figs", s_tables_figs), ("final_V1", s_final("V1")), ("final_V2", s_final("V2")),
             ("final_V3", s_final("V3", vertical=True)), ("vertical", s_vertical), ("vertical_figure", s_vertical_figure),
             ("checks", s_checks)],
-    "article": [("article", s_article)],
+    "summary": [("summary", s_summary)],
     "september": [("september", s_september)],
     "july": [("july", s_july)],
 }

@@ -1,4 +1,4 @@
-# Figure 11 of the article: amplitude ratio phone / reference in the final test on mountings V1 and V2, with the
+# Figure 11: amplitude ratio phone / reference in the final test on mountings V1 and V2, with the
 # correction applied by the phone application. (a) horizontal axis along the motion, (b) vertical axis z.
 # Redrawn for this repository from the analysis files (the first plotting script of this figure was not kept);
 # the plotted values are the per-run ratios of the final-test analysis (validare_finala_analiza.py, English final_test_analysis.py).
@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the input map of reproduce.py (REPRODUCED_MAP, else the English run, else the original run)
 _MAP = os.environ.get("REPRODUCED_MAP") or next((p for p in (os.path.join(ROOT, "reproduced", v, "input_map.json")
                                                 for v in ("english", "original")) if os.path.exists(p)), "")
-OUT = os.path.join(ROOT, "article", "out"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(ROOT, "summary", "out"); os.makedirs(OUT, exist_ok=True)
 def F(name):
     if os.path.exists(_MAP):
         m = json.load(open(_MAP, encoding="utf-8"))
