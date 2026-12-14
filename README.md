@@ -12,7 +12,7 @@ correction (also inside the phone application) on mountings that the fit did not
 
 | Folder | Content |
 |---|---|
-| `original/` | The code as it ran in the lab. Only one console message of `ziua_laborator.py` was shortened for this repository. Names, comments and console messages are in Romanian. `meta.json` of each run gives the SHA-256 prefix of the acquisition scripts it used; these files match. |
+| `original/` | The code as it ran in the lab. Only one console message of `ziua_laborator.py` and two text fields of the coefficient files (`corectie_telefon*.json`) were shortened for this repository; the coefficients are unchanged. Names, comments and console messages are in Romanian. `meta.json` of each run gives the SHA-256 prefix of the acquisition scripts it used; these files match. |
 | `english/` | The same code translated into English: file, folder, function and option names, comments, messages and output keys. The computations are not changed. |
 
 Both versions read the same raw records and give the same numbers: `reproduce.py` checks this for each version
@@ -42,6 +42,7 @@ matplotlib version can differ in anti-aliasing only.
 | `lab/`, `buletin_testare/` | Lab scripts: acquisition (arm, phone, reference) and analysis, the correction coefficients loaded in the phone application (`phone_correction.json`, `phone_correction_vertical.json`; original `corectie_telefon*.json`), the reference sensitivities from the calibration data cards (`reference_sensitivities.json`) and the arm poses and paths (`reference_pose_v*.json`, `kinova_long_line_*.json`). |
 | `lab/data/`, `buletin_testare/date/` | Progress files of each series (which run belongs to which mounting, and its status). In `original/`, after `unpack_data.py`, also one folder per run. The English scripts write their outputs to `english/lab/data/` and read the run folders from `original/buletin_testare/date/` (environment variable `LAB_RUNS` to use another folder). |
 | `tools/`, `bridge/`, `tests/` | Logger of the three sources on one laptop clock (`high_rate_logger.py`), QuantumX UDP receiver (`cx22b_live.py`), signal helpers, unit tests (from `english/` or `original/`: `python -m unittest tests.test_measurement_signal`, and the same for the other test files). |
+| `configuration/` (shared) | Final configuration (filter, gains, software versions), band gains and FIR coefficients of the two coefficient files, and a manifest of all 210 recorded runs with the role of each run and the runs not used. |
 | `android/` | Source of the phone application: 300 Hz raw accelerometer over USB (ADB reverse TCP 8766), and the same FIR band correction applied on the phone (`phone_corr` source). Build: `android/build_native.ps1` (Windows, Android SDK). |
 | `july_2026/` (in both) | Logger of the first trial of 15 July 2026 (`ee_imu_monitor.py`). |
 | `september_2026/` (shared) | Development session of 4 September 2026 (Sections 4.1 to 4.5): scripts (English), raw records in `data/`, saved intermediate results in `out/`. |
